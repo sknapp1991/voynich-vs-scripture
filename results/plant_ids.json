@@ -1,0 +1,3600 @@
+{
+ "note": "Published plant identifications for Voynich herbal folios, attributed to their proposers. Collected 2026-12-14 via read-only web; spot-check before relying on any entry. The medieval-name lists used in round 14 are NOT included (unverified).",
+ "sources": [
+  {
+   "id": "SHER",
+   "citation": "Edith Sherwood (& Erica Sherwood), The Voynich Botanical Plants, per-folio pages (2008-). Read via Internet Archive snapshot 2020-05-08 of plant_list.php pages 1-14.",
+   "url": "http://www.edithsherwood.com/voynich_botanical_plants/index.php (archive: https://web.archive.org/web/2019/http://www.edithsherwood.com/voynich_botanical_plants/plant_list.php?page=1)"
+  },
+  {
+   "id": "ATT",
+   "citation": "Computational Attacks on the Voynich Manuscript blog, 'Voynich Herbs' (26 Feb 2010): table of Dana Scott and Edith Sherwood IDs per folio.",
+   "url": "https://voynichattacks.wordpress.com/2010/02/26/voynich-herbs/"
+  },
+  {
+   "id": "VBOT",
+   "citation": "Steve D. (vmbot), Voynich Manuscript Botanical List, voynichbotany.wordpress.com (15 Sep 2012, revised to Dec 2012). Codes: 1 Ethel Voynich, 2 Dana Scott, 3 Edith Sherwood, 4 Steve D.",
+   "url": "https://voynichbotany.wordpress.com/2012/09/15/voynich-manuscript-botanical-list/"
+  },
+  {
+   "id": "VNU",
+   "citation": "Rene Zandbergen, voynich.nu quire pages, 'Tentative identifications' (ELV = Ethel Voynich, ThP = Theodore Petersen, with O'Neill/Holm/Manley credits). Quires 1-9, 15, 17. Read through a fetch tool that summarises pages, so transcription errors possible.",
+   "url": "https://www.voynich.nu/q01/index.html (also q02-q09, q15, q17)"
+  },
+  {
+   "id": "JT",
+   "citation": "Tucker, A.O. & Janick, J., Unraveling the Voynich Codex (Springer 2018), ch.4 'Phytomorph and Geomorph Identification' (Purdue draft PDF); extends Tucker & Talbert 2013 (HerbalGram 100) and Tucker & Janick 2016. Mesoamerican identifications; disputed by other researchers.",
+   "url": "https://hort.purdue.edu/newcrop/voynich/unraveling-voynich-chap-4-phytomorph.pdf ; http://cms.herbalgram.org/herbalgram/issue100/hg100-feat-voynich.html"
+  },
+  {
+   "id": "BAX",
+   "citation": "Bax, S. (2014), A proposed partial decoding of the Voynich script. Read via the seclusao.org mirror of the text (original PDF returned 403).",
+   "url": "https://stephenbax.net/wp-content/uploads/2014/01/Voynich-a-provisional-partial-decoding-BAX.pdf ; http://seclusao.org/2021/06/23/a-provisional-partial-decoding-of-the-voynich-script-stephen-bax-2014/"
+  },
+  {
+   "id": "ONEILL",
+   "citation": "O'Neill, H. (1944), Speculum 19: identification of sunflower (f93r) and chili pepper; moonwort on f100v. Cited via voynich.nu and Tucker & Janick; original not read.",
+   "url": "https://www.voynich.nu/q17/index.html"
+  },
+  {
+   "id": "R-BAX",
+   "citation": "Names cited by Bax 2014 (Arabic kharbaq, qnturiyun, 'arar etc.).",
+   "url": "see BAX"
+  }
+ ],
+ "folios": {
+  "f1r": [
+   {
+    "candidate": "Syzygium aromaticum",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "Attribution only via voynichbotany code (2)=Dana Scott; not in Scott's own table as retrieved"
+   }
+  ],
+  "f1v": [
+   {
+    "candidate": "Atropa belladonna",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Dana Scott",
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT",
+     "VNU",
+     "VBOT"
+    ],
+    "confidence_note": "Sherwood notes it was first identified by Petersen; voynichbotany credits Ethel Voynich"
+   },
+   {
+    "candidate": "Hyoscyamus niger",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Listed among Scott's alternatives (with Solanum nigrum, S. dulcamara)"
+   },
+   {
+    "candidate": "Solanum dulcamara",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Listed among Scott's alternatives"
+   },
+   {
+    "candidate": "Solanum nigrum",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Listed among Scott's alternatives"
+   }
+  ],
+  "f2r": [
+   {
+    "candidate": "Centaurea diffusa",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT",
+     "BAX"
+    ],
+    "confidence_note": "Sherwood: diffuse knapweed (alt C. biebersteinii). Bax adopts the Centaurea reading for his name analysis (genus-level)"
+   },
+   {
+    "candidate": "Centaurea cyanus",
+    "proposed_by": [
+     "Dana Scott",
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "ATT",
+     "VNU"
+    ],
+    "confidence_note": "ThP list gives 'cyanus silvestris' (O'Neill) and 'Centauria' (Holm)"
+   }
+  ],
+  "f2v": [
+   {
+    "candidate": "Nymphoides sp.",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Ethel Voynich (ELV)",
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "SHER",
+     "VNU",
+     "JT",
+     "VBOT"
+    ],
+    "confidence_note": "ELV 'Limnanthemum/Villarsia' = Nymphoides synonyms; Tucker & Janick: Nymphoides aquatica; voynichbotany attributes Nymphoides aquatica to code 2 (Scott) but Scott's table gives Nymphaea candida (conflict)"
+   },
+   {
+    "candidate": "Nymphaea alba",
+    "proposed_by": [
+     "Dana Scott",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "ATT",
+     "VNU"
+    ],
+    "confidence_note": "Scott table: Nymphaea candida (=N. alba aggregate); ThP: 'nenufar/Egyptian lotus' (Nymphaea)"
+   }
+  ],
+  "f3r": [
+   {
+    "candidate": "Celosia argentea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "Sherwood alt: Codiaeum variegatum (croton)"
+   },
+   {
+    "candidate": "Origanum dictamnus",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'Crassulatea (Cretan dittany)'; ELV 'dictamnus?' (ambiguous genus; Dictamnus albus vs Origanum dictamnus)"
+   }
+  ],
+  "f3v": [
+   {
+    "candidate": "Helleborus foetidus",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "SHER",
+     "BAX"
+    ],
+    "confidence_note": "Bax: genus Helleborus plausible, 'specific ID may be overconfident'; suggests H. niger; reads first word as KAUR (hellebore)"
+   },
+   {
+    "candidate": "Aconitum sp.",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "Steve D. 2012: monkshood (A. columbianum); later swapped with f96r"
+   }
+  ],
+  "f4r": [
+   {
+    "candidate": "Saxifraga cespitosa",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Hypericum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Centaurium erythraea",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f4v": [
+   {
+    "candidate": "Campanula rapunculus",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany codes 2,3"
+   },
+   {
+    "candidate": "Convolvulus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: Ipomoea?/scammonia?; ThP: convolvulus/ipomea?"
+   },
+   {
+    "candidate": "Cobaea sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "cf. C. biaurita (New World)"
+   }
+  ],
+  "f5r": [
+   {
+    "candidate": "Arnica montana",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Paris quadrifolia",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f5v": [
+   {
+    "candidate": "Malva sylvestris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Jatropha cathartica",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Agrimonia eupatoria",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Table pairs English 'Tennis Racket Plant' with this Latin name; pairing looks inconsistent"
+   },
+   {
+    "candidate": "Geranium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Parietaria sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f6r": [
+   {
+    "candidate": "Acanthus mollis",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany code (1) Ethel Voynich; voynich.nu ELV entry for f6r is Aristolochia? (conflict)"
+   },
+   {
+    "candidate": "Aristolochia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f6v": [
+   {
+    "candidate": "Eryngium maritimum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ricinus communis",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU",
+     "VBOT"
+    ],
+    "confidence_note": "Sherwood assigns castor oil to f9r instead"
+   },
+   {
+    "candidate": "Cnidoscolus texanus",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f7r": [
+   {
+    "candidate": "Trientalis europaea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Paeonia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Nymphaea alba",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'nymphaea alba; nenufar'"
+   }
+  ],
+  "f7v": [
+   {
+    "candidate": "Myrica gale",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Polygonum persicaria",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: Polygonum"
+   }
+  ],
+  "f8r": [
+   {
+    "candidate": "Pisum sativum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Atriplex hastata",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: atriplex/orache; ThP: praenanthes (O'Neill) / A. hastata"
+   }
+  ],
+  "f8v": [
+   {
+    "candidate": "Symphytum officinale",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Silene sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Nerium oleander",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV 'oleander?, verbena?'"
+   }
+  ],
+  "f9r": [
+   {
+    "candidate": "Ricinus communis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Rumex crispus",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Chelidonium majus",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Delphinium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f9v": [
+   {
+    "candidate": "Viola tricolor",
+    "proposed_by": [
+     "Dana Scott",
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "ATT",
+     "VNU"
+    ],
+    "confidence_note": "ThP: viola tricoloris, herba trinitatis (O'Neill credited); Sherwood adopts Scott genus-level Viola"
+   },
+   {
+    "candidate": "Viola bertolonii",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany codes 1,4"
+   },
+   {
+    "candidate": "Viola bicolor",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "Viola bicolor (V. rafinesquei), N. American pansy; Tucker & Janick call it the botanically accurate drawing"
+   }
+  ],
+  "f10r": [
+   {
+    "candidate": "Cichorium pumilum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Scabiosa sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f10v": [
+   {
+    "candidate": "Linnaea borealis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Helleborus orientalis",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: helleborus?"
+   }
+  ],
+  "f11r": [
+   {
+    "candidate": "Rosmarinus officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Silene sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f11v": [
+   {
+    "candidate": "Curcuma longa",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Leonurus sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f13r": [
+   {
+    "candidate": "Musa sp.",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "Sherwood: banana (voynichbotany: Musa acuminata)"
+   },
+   {
+    "candidate": "Petasites sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick",
+     "Theodore Petersen (ThP)",
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "JT",
+     "VNU"
+    ],
+    "confidence_note": "Tucker & Janick: Petasites cf. frigidus var. palmatus; ELV/ThP: Tussilago / tussilago petasites"
+   }
+  ],
+  "f13v": [
+   {
+    "candidate": "Lonicera periclymenum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Sedum sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'crossolatea / fetthenne'"
+   }
+  ],
+  "f14r": [
+   {
+    "candidate": "Scorzonera hispanica",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Sagittaria sagittifolia",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "'pfeilkraut'"
+   }
+  ],
+  "f14v": [
+   {
+    "candidate": "Stachys officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood writes Stachys monnieri"
+   },
+   {
+    "candidate": "Botrychium lunaria",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f15r": [
+   {
+    "candidate": "Sonchus oleraceus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f15v": [
+   {
+    "candidate": "Paris quadrifolia",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VNU"
+    ],
+    "confidence_note": "ThP 'harba paris'"
+   },
+   {
+    "candidate": "Lilium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f16r": [
+   {
+    "candidate": "Cannabis sativa",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Steve D. (voynichbotany)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT",
+     "VNU"
+    ],
+    "confidence_note": "ThP: canabis (hemp)"
+   },
+   {
+    "candidate": "Juniperus oxycedrus",
+    "proposed_by": [
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "BAX"
+    ],
+    "confidence_note": "Bax paper places this juniper identification on 'page 16r' (art historian Sara Peterson judged it possible, not confirmed); folio label as printed by Bax"
+   },
+   {
+    "candidate": "Aconitum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f16v": [
+   {
+    "candidate": "Carthamus lanatus",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Chrysanthemum sp.",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood alt: red yarrow (Achillea)"
+   },
+   {
+    "candidate": "Eryngium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "VNU",
+     "JT"
+    ],
+    "confidence_note": "Tucker & Janick cf. E. heterophyllum (New World)"
+   }
+  ],
+  "f17r": [
+   {
+    "candidate": "Catananche caerulea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f17v": [
+   {
+    "candidate": "Dioscorea sp.",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "SHER",
+     "JT"
+    ],
+    "confidence_note": "Tucker & Janick: D. composita (New World)"
+   },
+   {
+    "candidate": "Fallopia convolvulus",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany code 2"
+   },
+   {
+    "candidate": "Tamus communis",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f18r": [
+   {
+    "candidate": "Aster alpinus",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Calendula officinalis",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f18v": [
+   {
+    "candidate": "Telfairia pedata",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f19r": [
+   {
+    "candidate": "Polemonium caeruleum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f19v": [
+   {
+    "candidate": "Draba nivalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f20r": [
+   {
+    "candidate": "Astragalus hypoglottis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Arctostaphylos sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV 'arctostaphylis, poterium?'"
+   }
+  ],
+  "f20v": [
+   {
+    "candidate": "Cynara cardunculus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Tragopogon porrifolius",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV 'tragopogon, salsifica'"
+   }
+  ],
+  "f21r": [
+   {
+    "candidate": "Anagallis arvensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Euphorbia thymifolia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Polygonum aviculare",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "voynich.nu also notes an unattributed 'realistic' knotgrass comparison; ELV: Herniaria?"
+   }
+  ],
+  "f21v": [
+   {
+    "candidate": "Dictamnus albus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Sedum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f22r": [
+   {
+    "candidate": "Verbena officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f22v": [
+   {
+    "candidate": "Tulipa sp.",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Sedum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f23r": [
+   {
+    "candidate": "Pulsatilla vulgaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ribes malvaceum",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Veronica sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP also 'helleborum/stinkende Mierwurz'"
+   }
+  ],
+  "f23v": [
+   {
+    "candidate": "Borago officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Passiflora morifolia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "Passiflora subg. Decaloba cf. P. morifolia (New World)"
+   }
+  ],
+  "f24r": [
+   {
+    "candidate": "Cucumis sativus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Silene sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "Silene cf. S. menziesii infected with Microbotryum violaceum (New World)"
+   },
+   {
+    "candidate": "Lychnis sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'libnis alba behen'"
+   }
+  ],
+  "f24v": [
+   {
+    "candidate": "Ficus religiosa",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Pueraria lobata",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Lychnis sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f25r": [
+   {
+    "candidate": "Thymus sp.",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany: Thymus capitata"
+   },
+   {
+    "candidate": "Urtica sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "VNU",
+     "JT"
+    ],
+    "confidence_note": "Tucker & Janick cf. U. chamaedryoides; ThP also lists mint/Marrubium/Mercurialis candidates"
+   },
+   {
+    "candidate": "Parietaria sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Mentha sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f25v": [
+   {
+    "candidate": "Isatis tinctoria",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Plantago sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Leontopodium alpinum",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f26r": [
+   {
+    "candidate": "Prunella vulgaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Wigandia urens",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Gnaphalium sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f26v": [
+   {
+    "candidate": "Lens culinaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood alt: chickpea"
+   },
+   {
+    "candidate": "Verbena sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f27r": [
+   {
+    "candidate": "Spinacia oleracea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Asarum europaeum",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "voynich.nu page author separately notes an Asarum look (unattributed)"
+   },
+   {
+    "candidate": "Datura sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   },
+   {
+    "candidate": "Crocus sativus",
+    "proposed_by": [
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "BAX"
+    ],
+    "confidence_note": "Bax: speculative only ('KSAR' reminiscent of kesar); he doubts it because leaves do not match"
+   }
+  ],
+  "f27v": [
+   {
+    "candidate": "Dianthus superbus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Tagetes patula",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "New World species"
+   }
+  ],
+  "f28r": [
+   {
+    "candidate": "Aristolochia sp.",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Rumex sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Arum sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f28v": [
+   {
+    "candidate": "Rhododendron caucasicum",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Dahlia imperialis",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "New World species"
+   },
+   {
+    "candidate": "Arnica sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f29r": [
+   {
+    "candidate": "Lactuca sativa",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "var. longifolia"
+   },
+   {
+    "candidate": "Arctium lappa",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f29v": [
+   {
+    "candidate": "Nigella sativa",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Ellie Velinska",
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "SHER",
+     "BAX"
+    ],
+    "confidence_note": "Velinska 2013 and Sherwood agree (per Bax); Bax reads the first words as 'Kaur black' or 'black seed'"
+   },
+   {
+    "candidate": "Anemone tuberosa",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f30r": [
+   {
+    "candidate": "Prunella vulgaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Menyanthes trifoliata",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f30v": [
+   {
+    "candidate": "Cuscuta europaea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Penthorum sedoides",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Lithospermum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP: boragine"
+   }
+  ],
+  "f31r": [
+   {
+    "candidate": "Erigeron acris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Hyoscyamus niger",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Gossypium sp.",
+    "proposed_by": [
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "BAX"
+    ],
+    "confidence_note": "Bax: 'tempting' reading KOOTON=cotton but doubts it, flower/bud features missing"
+   }
+  ],
+  "f31v": [
+   {
+    "candidate": "Valeriana officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Achillea filipendulina",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Heracleum sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f32r": [
+   {
+    "candidate": "Veronica triphyllos",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Mentha sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP also Prunella vulgaris"
+   },
+   {
+    "candidate": "Ocimum campechianum",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f32v": [
+   {
+    "candidate": "Campanula rotundifolia",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ipomoea pubescens",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Malva sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f33r": [
+   {
+    "candidate": "Silene vulgaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Allionia incarnata",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Mandragora officinarum",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f33v": [
+   {
+    "candidate": "Tanacetum parthenium",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Astrantia major",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Psacalium sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "Tucker & Janick: Psacalium or Pippenalia? (query)"
+   },
+   {
+    "candidate": "Knautia/Scabiosa sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f34r": [
+   {
+    "candidate": "Anemone hortensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood: comparison plant 'unknown but may be'"
+   },
+   {
+    "candidate": "Cirsium arvense",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Scabiosa sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f34v": [
+   {
+    "candidate": "Lunaria annua",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Eryngium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f35r": [
+   {
+    "candidate": "Cichorium intybus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f35v": [
+   {
+    "candidate": "Ribes nigrum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Quercus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV/ThP 'uva quercina' (oak-grape) reading; not a firm species ID"
+   }
+  ],
+  "f36r": [
+   {
+    "candidate": "Delphinium staphisagria",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Geranium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f36v": [
+   {
+    "candidate": "Lamium amplexicaule",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Cannabis sativa",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: cannabis/Indian hemp"
+   },
+   {
+    "candidate": "Dorstenia contrajerva",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f37r": [
+   {
+    "candidate": "Mentha longifolia",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Sambucus ebulus",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Valeriana officinalis",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f37v": [
+   {
+    "candidate": "Emilia fosbergii",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Kalanchoe fedtschenkoi",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Scott column reads 'fedtschenkoi englerii' (genus not given; Kalanchoe is my guess)"
+   }
+  ],
+  "f38r": [
+   {
+    "candidate": "Equisetum arvense",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f38v": [
+   {
+    "candidate": "Euphorbia myrsinites",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Lythrum salicaria",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Cynara sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f39r": [
+   {
+    "candidate": "Crocus sativus",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany codes 1,4"
+   },
+   {
+    "candidate": "Colchicum autumnale",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f39v": [
+   {
+    "candidate": "Tagetes patula",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "New World species"
+   },
+   {
+    "candidate": "Phacelia crenulata",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Primula sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f40r": [
+   {
+    "candidate": "Erodium malacoides",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Primula sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f40v": [
+   {
+    "candidate": "Crocus vernus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Epiphyllum oxypetalum",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "New World cactus"
+   },
+   {
+    "candidate": "Helianthus tuberosus",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'thistle, Jerusalem artichoke'"
+   },
+   {
+    "candidate": "Smallanthus sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f41r": [
+   {
+    "candidate": "Origanum vulgare",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Carduus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f41v": [
+   {
+    "candidate": "Coriandrum sativum",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Stephen Bax"
+    ],
+    "source_ids": [
+     "SHER",
+     "BAX",
+     "VBOT"
+    ],
+    "confidence_note": "Bax accepts Sherwood and reads a marginal word as a coriander name"
+   },
+   {
+    "candidate": "Daucus carota",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f42r": [
+   {
+    "candidate": "Typhonium flagelliforme",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Rhus aromatica",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ranunculus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP: arum/sagittaria"
+   }
+  ],
+  "f42v": [
+   {
+    "candidate": "Aquilegia vulgaris",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VNU"
+    ],
+    "confidence_note": "ELV 'aquilegia?'"
+   },
+   {
+    "candidate": "Calathea sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "cf. C. loeseneri (New World)"
+   }
+  ],
+  "f43r": [
+   {
+    "candidate": "Stellaria media",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f43v": [
+   {
+    "candidate": "Elytrigia repens",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Fagopyrum esculentum",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Polygonum bistorta",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: polygonum"
+   }
+  ],
+  "f44r": [
+   {
+    "candidate": "Mandragora officinarum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Veratrum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked by ELV"
+   }
+  ],
+  "f44v": [
+   {
+    "candidate": "Apium graveolens",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f45r": [
+   {
+    "candidate": "Atriplex hortensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Glycyrrhiza glabra",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   },
+   {
+    "candidate": "Salvia cacaliifolia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f45v": [
+   {
+    "candidate": "Lavandula angustifolia",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Teucrium chamaedrys",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV 'teucrium?'; ThP includes veronica/ehrenpreis"
+   },
+   {
+    "candidate": "Hyptis albida",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f46r": [
+   {
+    "candidate": "Leucanthemum vulgare",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Asclepias sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f46v": [
+   {
+    "candidate": "Inula conyza",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Tanacetum parthenium",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Anchusa sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'boragine, anchusa'"
+   }
+  ],
+  "f47r": [
+   {
+    "candidate": "Sempervivum tectorum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Alchemilla vulgaris",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f47v": [
+   {
+    "candidate": "Pulmonaria officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Arnica montana",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Anchusa sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   },
+   {
+    "candidate": "Doronicum pardalianches",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Karl Holm (as credited in Petersen's list on voynich.nu)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP/Holm 'pardalianches'"
+   },
+   {
+    "candidate": "Cynoglossum grande",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f48r": [
+   {
+    "candidate": "Adonis vernalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Hyoscyamus niger",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VNU",
+     "VBOT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f48v": [
+   {
+    "candidate": "Ruta graveolens",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Geum sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f49r": [
+   {
+    "candidate": "Nymphaea caerulea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Lithophragma affine",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Convolvulus scammonia",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked by ELV"
+   },
+   {
+    "candidate": "Tamus communis",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Karl Holm (as credited in Petersen's list on voynich.nu)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f49v": [
+   {
+    "candidate": "Centella asiatica",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Lunaria sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Cyclamen sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Karl Holm (as credited in Petersen's list on voynich.nu)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f50r": [
+   {
+    "candidate": "Astrantia major",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Cynara cardunculus",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'artichoke; species of sunflower?'"
+   }
+  ],
+  "f50v": [
+   {
+    "candidate": "Gentiana frigida",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Telopea speciosissima",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "Southern-hemisphere shrub (waratah)"
+   }
+  ],
+  "f51r": [
+   {
+    "candidate": "Cakile maritima",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Fuchsia thymifolia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Mandragora officinarum",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP credits Manley"
+   }
+  ],
+  "f51v": [
+   {
+    "candidate": "Salvia officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Verbascum thapsiforme",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Symphytum officinale",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV 'lycopsis ... symphytum'"
+   },
+   {
+    "candidate": "Phacelia integrifolia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f52r": [
+   {
+    "candidate": "Anemone coronaria",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Anemone patens",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Aristolochia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f52v": [
+   {
+    "candidate": "Polystichum setiferum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood: fern, species not determinable"
+   },
+   {
+    "candidate": "Acanthus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "query-marked"
+   }
+  ],
+  "f53r": [
+   {
+    "candidate": "Achillea ptarmica",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Inula helenium",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ambrosia sp.",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "cf. A. ambrosioides (New World)"
+   }
+  ],
+  "f53v": [
+   {
+    "candidate": "Hieracium aurantiacum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "ThP: Hieracium"
+   }
+  ],
+  "f54r": [
+   {
+    "candidate": "Cirsium oleraceum",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Carduus sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f54v": [
+   {
+    "candidate": "Perovskia atriplicifolia",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Solanum dulcamara",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f55r": [
+   {
+    "candidate": "Fumaria officinalis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Diastema hispidum",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f55v": [
+   {
+    "candidate": "Brassica oleracea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Veltheimia bracteata",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": "South African bulb"
+   }
+  ],
+  "f56r": [
+   {
+    "candidate": "Drosera sp.",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "voynichbotany: D. intermedia"
+   },
+   {
+    "candidate": "Borago officinalis",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ELV: 'Borago or a near relative'"
+   },
+   {
+    "candidate": "Phacelia campanularia",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f56v": [
+   {
+    "candidate": "Cycas revoluta",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Aristolochia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f57r": [
+   {
+    "candidate": "Sherardia arvensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Ipomoea nil",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Geranium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f65r": [
+   {
+    "candidate": "Alchemilla vulgaris",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Valeriana albonervata",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   },
+   {
+    "candidate": "Geranium sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Spiraea filipendula",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'rue, dropwort, spiraea filipendula'"
+   }
+  ],
+  "f65v": [
+   {
+    "candidate": "Centaurea cyanus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Anthemis sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "chamomile"
+   }
+  ],
+  "f66v": [
+   {
+    "candidate": "Satureja montana",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Aristolochia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Primula sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f87r": [
+   {
+    "candidate": "Satureja hortensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f87v": [
+   {
+    "candidate": "Primula vulgaris",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "VNU"
+    ],
+    "confidence_note": "Sherwood left plant; ThP 'primula (Dianthus)'"
+   },
+   {
+    "candidate": "Pedicularis flammea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood right plant"
+   },
+   {
+    "candidate": "Senecio sp.",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Kleinia sp.",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Tanacetum vulgare",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP right plant: tansy/wegrain; schafgarbe=Achillea millefolium"
+   }
+  ],
+  "f89v": [
+   {
+    "candidate": "Actaea spicata",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood middle plant, folio label as Sherwood gives it"
+   },
+   {
+    "candidate": "Zantedeschia sp.",
+    "proposed_by": [
+     "Ethel Voynich (ELV)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany: bottom row middle"
+   }
+  ],
+  "f90r": [
+   {
+    "candidate": "Papaver somniferum",
+    "proposed_by": [
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)",
+     "Karl Holm (as credited in Petersen's list on voynich.nu)"
+    ],
+    "source_ids": [
+     "VNU",
+     "VBOT"
+    ],
+    "confidence_note": "f90r1; ThP cites Holm"
+   },
+   {
+    "candidate": "Campanula rapunculoides",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "f90r2"
+   },
+   {
+    "candidate": "Artemisia absinthium",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "f90r2"
+   },
+   {
+    "candidate": "Conyza bonariensis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood label 90r; voynichbotany lists it as 90v2"
+   }
+  ],
+  "f90v": [
+   {
+    "candidate": "Eruca vesicaria",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "VBOT"
+    ],
+    "confidence_note": "voynichbotany f90v1"
+   },
+   {
+    "candidate": "Caulanthus heterophyllus",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f93r": [
+   {
+    "candidate": "Helianthus annuus",
+    "proposed_by": [
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)",
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "VNU",
+     "JT"
+    ],
+    "confidence_note": "New World; O'Neill 1944"
+   },
+   {
+    "candidate": "Cynara cardunculus",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood artichoke"
+   },
+   {
+    "candidate": "Tanacetum vulgare",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   }
+  ],
+  "f93v": [
+   {
+    "candidate": "Lupinus sp.",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Actaea rubra",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": "Tucker & Janick put Actaea rubra on f95r"
+   },
+   {
+    "candidate": "Manihot rubricaulis",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ],
+  "f94r": [
+   {
+    "candidate": "Botrychium lunaria",
+    "proposed_by": [
+     "Edith Sherwood",
+     "Dana Scott",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT",
+     "VNU"
+    ],
+    "confidence_note": "ThP: botriculum/lunaria; Sherwood says identified by Scott"
+   },
+   {
+    "candidate": "Duranta erecta",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "folio numbering for f93-f96 differs between sources"
+   }
+  ],
+  "f94v": [
+   {
+    "candidate": "Agrostemma githago",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood 94v left"
+   },
+   {
+    "candidate": "Glycyrrhiza glabra",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood 94v middle (voynichbotany renumbers 95r1)"
+   },
+   {
+    "candidate": "Plantago lanceolata",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood 94v right (voynichbotany renumbers 95r2)"
+   }
+  ],
+  "f95r": [
+   {
+    "candidate": "Sambucus nigra",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": "Sherwood f95r (voynichbotany lists as 95v2)"
+   },
+   {
+    "candidate": "Berberis sp.",
+    "proposed_by": [
+     "Dana Scott"
+    ],
+    "source_ids": [
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Actaea rubra",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick",
+     "Ethel Voynich (ELV)",
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "JT",
+     "VNU"
+    ],
+    "confidence_note": "Tucker & Janick f95r; voynich.nu lists ELV/ThP actaea under f95v2"
+   }
+  ],
+  "f95v": [
+   {
+    "candidate": "Alcea rosea",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER",
+     "ATT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Artemisia absinthium",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "f95v1"
+   }
+  ],
+  "f96r": [
+   {
+    "candidate": "Angelica archangelica",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Helleborus foetidus",
+    "proposed_by": [
+     "Steve D. (voynichbotany)"
+    ],
+    "source_ids": [
+     "VBOT"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Dipsacus sp.",
+    "proposed_by": [
+     "Theodore Petersen (ThP)",
+     "Hugh O'Neill (as credited in Petersen's list on voynich.nu, or directly for f93r)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP also 'calendula'"
+   }
+  ],
+  "f96v": [
+   {
+    "candidate": "Tamus communis",
+    "proposed_by": [
+     "Edith Sherwood"
+    ],
+    "source_ids": [
+     "SHER"
+    ],
+    "confidence_note": ""
+   },
+   {
+    "candidate": "Chenopodium bonus-henricus",
+    "proposed_by": [
+     "Theodore Petersen (ThP)"
+    ],
+    "source_ids": [
+     "VNU"
+    ],
+    "confidence_note": "ThP 'smilax/chenopodium (good king henry)'"
+   },
+   {
+    "candidate": "Dioscorea mexicana",
+    "proposed_by": [
+     "Arthur Tucker & Jules Janick"
+    ],
+    "source_ids": [
+     "JT"
+    ],
+    "confidence_note": "New World"
+   }
+  ]
+ }
+}

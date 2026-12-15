@@ -1,0 +1,186 @@
+{
+ "VOYNICH": {
+  "families": {
+   "types": 7158,
+   "pct_types_with_one_letter_shorter_sibling": 71.1,
+   "where_the_extra_letter_sits": {
+    "start": 32,
+    "middle": 43,
+    "end": 25
+   }
+  },
+  "doubling": {
+   "doubles": 244,
+   "distinct_doubled_words": 97,
+   "top5_share_pct": 25,
+   "times_more_than_random": 2.5,
+   "top": [
+    "chol x20",
+    "daiin x11",
+    "qokedy x11",
+    "qokeedy x10",
+    "ol x9",
+    "shedy x9",
+    "or x7",
+    "shol x6"
+   ]
+  }
+ },
+ "Hebrew MT, no vowel marks": {
+  "families": {
+   "types": 7233,
+   "pct_types_with_one_letter_shorter_sibling": 67.9,
+   "where_the_extra_letter_sits": {
+    "start": 43,
+    "middle": 34,
+    "end": 24
+   }
+  },
+  "doubling": {
+   "doubles": 18,
+   "distinct_doubled_words": 18,
+   "top5_share_pct": 28,
+   "times_more_than_random": 0.2,
+   "top": [
+    "מלך x1",
+    "ושמע x1",
+    "פינחס x1",
+    "מריות x1",
+    "ואחז x1",
+    "שבת x1",
+    "ומקלות x1",
+    "שלום x1"
+   ]
+  }
+ },
+ "Hebrew MT, WITH vowel marks": {
+  "families": {
+   "types": 11246,
+   "pct_types_with_one_letter_shorter_sibling": 3.8,
+   "where_the_extra_letter_sits": {
+    "start": 24,
+    "middle": 51,
+    "end": 25
+   }
+  },
+  "doubling": {
+   "doubles": 9,
+   "distinct_doubled_words": 9,
+   "top5_share_pct": 56,
+   "times_more_than_random": 0.2,
+   "top": [
+    "וְאָחָז x1",
+    "וּמִקְלוֹת x1",
+    "שָׁלוֹם x1",
+    "בַּבֹּקֶר x1",
+    "לַזָּהָב x1",
+    "מְאֹד x1",
+    "מִזְבֵּחַ x1",
+    "חֲמִשִּׁים x1"
+   ]
+  }
+ },
+ "Arabic Quran (marks stripped)": {
+  "families": {
+   "types": 7283,
+   "pct_types_with_one_letter_shorter_sibling": 42.2,
+   "where_the_extra_letter_sits": {
+    "start": 48,
+    "middle": 28,
+    "end": 23
+   }
+  },
+  "doubling": {
+   "doubles": 3,
+   "distinct_doubled_words": 3,
+   "top5_share_pct": 100,
+   "times_more_than_random": 0.0,
+   "top": [
+    "ءامنوا x1",
+    "ٱلله x1",
+    "فيه x1"
+   ]
+  }
+ },
+ "Latin Vulgate": {
+  "families": {
+   "types": 6572,
+   "pct_types_with_one_letter_shorter_sibling": 19.1,
+   "where_the_extra_letter_sits": {
+    "start": 16,
+    "middle": 24,
+    "end": 59
+   }
+  },
+  "doubling": {
+   "doubles": 28,
+   "distinct_doubled_words": 26,
+   "top5_share_pct": 25,
+   "times_more_than_random": 0.1,
+   "top": [
+    "sellum x2",
+    "achitob x2",
+    "jectan x1",
+    "aminadab x1",
+    "booz x1",
+    "isai x1",
+    "ethei x1",
+    "zabad x1"
+   ]
+  }
+ },
+ "Greek NT (Tischendorf)": {
+  "families": {
+   "types": 6613,
+   "pct_types_with_one_letter_shorter_sibling": 15.9,
+   "where_the_extra_letter_sits": {
+    "start": 19,
+    "end": 67,
+    "middle": 14
+   }
+  },
+  "doubling": {
+   "doubles": 8,
+   "distinct_doubled_words": 8,
+   "top5_share_pct": 62,
+   "times_more_than_random": 0.0,
+   "top": [
+    "βιωτικα x1",
+    "η x1",
+    "συνειδησιν x1",
+    "υμας x1",
+    "ναι x1",
+    "ου x1",
+    "φειδομενως x1",
+    "σαουλ x1"
+   ]
+  }
+ },
+ "English KJV": {
+  "families": {
+   "types": 3202,
+   "pct_types_with_one_letter_shorter_sibling": 20.4,
+   "where_the_extra_letter_sits": {
+    "start": 27,
+    "end": 46,
+    "middle": 27
+   }
+  },
+  "doubling": {
+   "doubles": 11,
+   "distinct_doubled_words": 10,
+   "top5_share_pct": 55,
+   "times_more_than_random": 0.0,
+   "top": [
+    "thousand x2",
+    "men x1",
+    "phinehas x1",
+    "meraioth x1",
+    "sons x1",
+    "peace x1",
+    "ornan x1",
+    "thine x1"
+   ]
+  }
+ }
+}

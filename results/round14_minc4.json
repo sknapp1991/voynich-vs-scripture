@@ -1,0 +1,97 @@
+{
+ "minc": 4,
+ "window": 8,
+ "restarts": 60,
+ "lns": 1500,
+ "avg_names": 12,
+ "results": {
+  "Macer TRUE (real name + 11 decoys) trial 0": {
+   "pages": 77,
+   "matched": 14,
+   "share": 0.182
+  },
+  "Macer FALSE (only wrong names, 12) trial 0": {
+   "pages": 77,
+   "matched": 12,
+   "share": 0.156
+  },
+  "Macer TRUE (real name + 11 decoys) trial 1": {
+   "pages": 77,
+   "matched": 9,
+   "share": 0.117
+  },
+  "Macer FALSE (only wrong names, 12) trial 1": {
+   "pages": 77,
+   "matched": 12,
+   "share": 0.156
+  },
+  "Macer TRUE (real name + 11 decoys) trial 2": {
+   "pages": 77,
+   "matched": 13,
+   "share": 0.169
+  },
+  "Macer FALSE (only wrong names, 12) trial 2": {
+   "pages": 77,
+   "matched": 13,
+   "share": 0.169
+  },
+  "Macer under the REAL key trial 0": {
+   "true_lists": 23,
+   "false_lists": 0
+  },
+  "Macer under the REAL key trial 1": {
+   "true_lists": 23,
+   "false_lists": 0
+  },
+  "Macer under the REAL key trial 2": {
+   "true_lists": 23,
+   "false_lists": 0
+  },
+  "Voynich REAL candidates (all published IDs, all names)": {
+   "pages": 121,
+   "matched": 6,
+   "share": 0.05
+  },
+  "Voynich SHUFFLED candidates (wrong pages) trial 0": {
+   "pages": 121,
+   "matched": 4,
+   "share": 0.033
+  },
+  "Voynich SHUFFLED candidates (wrong pages) trial 1": {
+   "pages": 121,
+   "matched": 6,
+   "share": 0.05
+  },
+  "Voynich SHUFFLED candidates (wrong pages) trial 2": {
+   "pages": 121,
+   "matched": 5,
+   "share": 0.041
+  },
+  "Voynich SHUFFLED candidates (wrong pages) trial 3": {
+   "pages": 121,
+   "matched": 5,
+   "share": 0.041
+  },
+  "Voynich SHUFFLED candidates (wrong pages) trial 4": {
+   "pages": 121,
+   "matched": 5,
+   "share": 0.041
+  }
+ },
+ "voynich_best_key": {
+  "ch": "s",
+  "p": "d",
+  "sh": "_",
+  "k": "_",
+  "l": "f",
+  "f": "m",
+  "r": "b",
+  "ckh": "l",
+  "y": "t",
+  "q": "_",
+  "t": "n",
+  "d": "r",
+  "e": "_",
+  "o": "k"
+ }
+}

@@ -1,0 +1,21 @@
+VOYNICH target: {'h2': 2.25, 'mean_len': 4.94, 'top10_share': 0.13, 'near_repeat_pct': 4.4, 'sib': 68.3, 'mid': 42}
+Latin Vulgate                    as written                     dist  8.63  h2 3.35  len 5.35  top10 0.237  near 0.36  sib 18.0  mid 26
+Latin Vulgate                    vowel-less                     dist  5.58  h2 3.12  len 3.30  top10 0.254  near 2.05  sib 68.3  mid 39
+Latin Vulgate                    Hebrew-style (Knaanic-like)    dist  6.24  h2 3.11  len 4.51  top10 0.248  near 1.39  sib 44.9  mid 39
+Latin Vulgate                    Hebrew-style + loose           dist  6.22  h2 3.16  len 4.59  top10 0.238  near 1.44  sib 48.7  mid 53
+Latin herbals (Macer+Walahfrid)  as written                     dist  8.78  h2 3.31  len 5.86  top10 0.120  near 0.22  sib 17.0  mid 21
+Latin herbals (Macer+Walahfrid)  vowel-less                     dist  6.31  h2 3.21  len 3.55  top10 0.135  near 1.32  sib 76.3  mid 42
+Latin herbals (Macer+Walahfrid)  Hebrew-style (Knaanic-like)    dist  7.15  h2 3.15  len 4.89  top10 0.126  near 0.61  sib 46.2  mid 41
+Latin herbals (Macer+Walahfrid)  Hebrew-style + loose           dist   7.3  h2 3.21  len 4.99  top10 0.111  near 0.59  sib 50.1  mid 54
+Czech 1613                       as written                     dist  7.73  h2 3.33  len 4.36  top10 0.189  near 0.91  sib 29.2  mid 15
+Czech 1613                       vowel-less                     dist  4.64  h2 3.24  len 2.71  top10 0.225  near 4.39  sib 72.1  mid 30
+Czech 1613                       Hebrew-style (Knaanic-like)    dist  5.31  h2 3.18  len 3.55  top10 0.224  near 2.32  sib 54.1  mid 31
+Czech 1613                       Hebrew-style + loose           dist  5.32  h2 3.22  len 3.63  top10 0.221  near 2.25  sib 58.9  mid 48
+Middle English 1380s             as written                     dist  8.05  h2 3.03  len 4.08  top10 0.318  near 0.56  sib 28.3  mid 27
+Middle English 1380s             vowel-less                     dist  5.19  h2 2.75  len 2.70  top10 0.362  near 5.62  sib 76.6  mid 31
+Middle English 1380s             Hebrew-style (Knaanic-like)    dist  5.17  h2 2.83  len 3.33  top10 0.349  near 2.79  sib 47.9  mid 39
+Middle English 1380s             Hebrew-style + loose           dist   5.2  h2 2.88  len 3.40  top10 0.344  near 2.68  sib 56.2  mid 52
+German 1912                      as written                     dist  8.39  h2 3.17  len 4.82  top10 0.244  near 0.27  sib 28.8  mid 18
+German 1912                      vowel-less                     dist  4.64  h2 3.00  len 3.19  top10 0.278  near 2.97  sib 68.0  mid 36
+German 1912                      Hebrew-style (Knaanic-like)    dist  6.14  h2 3.09  len 3.75  top10 0.263  near 1.51  sib 54.9  mid 38
+German 1912                      Hebrew-style + loose           dist  6.16  h2 3.14  len 3.82  top10 0.242  near 1.48  sib 59.3  mid 51

@@ -1,0 +1,44 @@
+T1 value spread: share of words that are [prefix]a+i*k+n, and k distribution, by section
+  stars            words  11642  family 18.4%   k=0..3:  1.2% 34.8% 62.1%  1.9%
+  herbal           words  10874  family 15.0%   k=0..3:  3.3% 16.2% 78.8%  1.7%
+  bath/biological  words   6200  family 13.2%   k=0..3:  1.1% 52.3% 44.8%  1.8%
+  pharma           words   2314  family 12.4%   k=0..3:  0.0% 14.6% 83.7%  1.7%
+  text             words   2294  family 16.3%   k=0..3:  1.6% 25.4% 68.2%  4.8%
+
+VOYNICH, all paragraph text: k = i-count in [prefix]a+i*k+n
+  counts by k: {0: 96, 1: 1605, 2: 3593, 3: 111}
+  T2 next word, k=0 vs k=1: JSD between 0.877, noise floor 0.929, ratio 0.94  (n=29 per half)
+  T2 next word, k=1 vs k=2: JSD between 0.473, noise floor 0.381, ratio 1.24  (n=721 per half)
+  T2 next word, k=2 vs k=3: JSD between 0.872, noise floor 0.861, ratio 1.01  (n=46 per half)
+  T3 consecutive lines: {'pairs': 2870, 'up_by_one': 0.164, 'up_by_one_shuffled': 0.204, 'same': 0.644, 'same_shuffled': 0.561}
+  T4 k=0: first 6%  mid 54%  last 40%  (n=96)
+  T4 k=1: first 14%  mid 76%  last 10%  (n=1605)
+  T4 k=2: first 15%  mid 74%  last 11%  (n=3593)
+  T4 k=3: first 4%  mid 79%  last 17%  (n=111)
+
+VOYNICH, bath/biological only
+  counts by k: {0: 9, 1: 428, 2: 367, 3: 15}
+  T2 next word, k=1 vs k=2: JSD between 0.487, noise floor 0.438, ratio 1.11  (n=169 per half)
+  T3 consecutive lines: {'pairs': 482, 'up_by_one': 0.21, 'up_by_one_shuffled': 0.251, 'same': 0.575, 'same_shuffled': 0.476}
+  T4 k=1: first 13%  mid 82%  last 5%  (n=428)
+  T4 k=2: first 15%  mid 77%  last 8%  (n=367)
+
+VOYNICH, same prefix only (d-: dain/daiin/daiiin)
+  counts by k: {0: 12, 1: 188, 2: 768, 3: 19}
+  T2 next word, k=1 vs k=2: JSD between 0.771, noise floor 0.723, ratio 1.07  (n=81 per half)
+  T3 consecutive lines: {'pairs': 831, 'up_by_one': 0.138, 'up_by_one_shuffled': 0.159, 'same': 0.703, 'same_shuffled': 0.656}
+  T4 k=1: first 26%  mid 60%  last 14%  (n=188)
+  T4 k=2: first 21%  mid 63%  last 17%  (n=768)
+  control, different Voynich words chedy vs shedy: ratio 1.02 (n=200)
+  control, different Voynich words chedy vs qokeey: ratio 1.02 (n=146)
+
+RECIPES 15th c. (Austin ed.), Roman numerals ij/iij/iiij (k = value)
+  counts by k: {2: 73, 3: 64, 4: 29}
+  T2 next word, k=2 vs k=3: JSD between 0.596, noise floor 0.427, ratio 1.4  (n=28 per half)
+  T3 consecutive lines: {'pairs': 130, 'up_by_one': 0.223, 'up_by_one_shuffled': 0.204, 'same': 0.485, 'same_shuffled': 0.405}
+  T4 k=2: first 11%  mid 79%  last 10%  (n=73)
+  T4 k=3: first 8%  mid 81%  last 11%  (n=64)
+  most common word after a numeral: [('or', 26), ('cours', 23), ('in', 7), ('peces', 6), ('quarterys', 6), ('of', 4), ('and', 4), ('tymes', 3), ('galouns', 2), ('dele', 2)]
+  control, different recipe words take vs caste: ratio 1.8 (n=261)
+
+T3b within-page: same k next line 0.645 vs lines shuffled inside each page 0.637; up-by-one 0.167 vs 0.169

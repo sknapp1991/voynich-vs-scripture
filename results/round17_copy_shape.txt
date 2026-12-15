@@ -1,0 +1,48 @@
+CONTROL translation Vulgate vs KJV, 1326 chapters: Spearman, permutation p = (0.983, 0.001)
+  first 60 chapters only: (0.989, 0.0002)
+  first 25 chapters only: (0.967, 0.0002)
+
+VOYNICH herbal pages whose candidate plant (exactly one Macer chapter) is in Macer: 40
+  f1v     words   82  <-> Macer jusquiamus     verses 29
+  f2r     words   79  <-> Macer centaurea      verses 19
+  f3r     words  110  <-> Macer origanum       verses 40
+  f3v     words   85  <-> Macer elleborus      verses 26
+  f4r     words   61  <-> Macer centaurea      verses 19
+  f5v     words   47  <-> Macer malva          verses 31
+  f6r     words   80  <-> Macer aristolochia   verses 42
+  f7r     words   57  <-> Macer paeonia        verses 36
+  f8r     words  134  <-> Macer atriplex       verses 10
+  f9r     words   74  <-> Macer chelidonia     verses 19
+  f9v     words   74  <-> Macer violae         verses 53
+  f10v    words   57  <-> Macer elleborus      verses 26
+  f14v    words   72  <-> Macer betonica       verses 63
+  f15v    words   72  <-> Macer lilium         verses 35
+  f22r    words  103  <-> Macer verbena        verses 44
+  f23v    words   86  <-> Macer buglossa       verses 12
+  f25v    words   57  <-> Macer plantago       verses 71
+  f26v    words   93  <-> Macer verbena        verses 44
+  f27r    words   85  <-> Macer asarum         verses 37
+  f28r    words   60  <-> Macer aristolochia   verses 42
+  f29r    words   60  <-> Macer lactuca        verses 11
+  f31r    words  103  <-> Macer jusquiamus     verses 29
+  f32r    words   72  <-> Macer mentha         verses 16
+  f32v    words   79  <-> Macer malva          verses 31
+  f37r    words   73  <-> Macer mentha         verses 16
+  f41r    words   86  <-> Macer origanum       verses 40
+  f44r    words   74  <-> Macer elleborus      verses 26
+  f44v    words   98  <-> Macer apium          verses 34
+  f46v    words  111  <-> Macer enula          verses 14
+  f48v    words  114  <-> Macer ruta           verses 65
+  f51v    words   75  <-> Macer salvia         verses 12
+  f52r    words   63  <-> Macer aristolochia   verses 42
+  f53r    words   57  <-> Macer enula          verses 14
+  f55v    words   94  <-> Macer caulis         verses 63
+  f56r    words  101  <-> Macer buglossa       verses 12
+  f56v    words   90  <-> Macer aristolochia   verses 42
+  f65v    words   39  <-> Macer centaurea      verses 19
+  f87r    words  102  <-> Macer satureia       verses 27
+  f94v    words   87  <-> Macer plantago       verses 71
+  f96r    words   78  <-> Macer elleborus      verses 26
+Spearman (page words vs Macer verses), permutation p = (0.097, 0.2665)
+
+shape only (no pairing): Voynich herbal words/page median 80 | Macer verses/chapter median 27.5 | ratio max/median Voynich 2.7 Macer 2.6

@@ -1,0 +1,20 @@
+ARABIC Quran, 2-letter starts:  لل:60%  ول:42%  ٱل:41%  يت:36%  لي:32%  وي:29%  وا:21%  فا:21%  فٱ:18%  ان:17%  وٱ:10%  يع:10%  يس:7%  بٱ:6%
+   -> 'ٱل': 41% (n=399), rank 3 of 15; median of other starts 21%
+LATIN Vulgate, 2-letter starts:  ad:20%  ex:19%  de:14%  in:13%  vi:12%  je:12%  qu:9%  ab:9%  me:8%  mi:8%  di:7%  su:7%  pa:6%  ma:5%
+   -> 'in': 13% (n=91), rank 3 of 28; median of other starts 5%
+   -> 'ad': 20% (n=35), rank 1 of 28; median of other starts 5%
+   -> 're': 3% (n=78), rank 17 of 28; median of other starts 5%
+LATIN Vulgate, 3-letter starts:  ven:35%  per:24%  hab:14%  præ:12%  reg:10%  con:7%  fac:4%  pro:3%
+   -> 'con': 7% (n=59), rank 5 of 6; median of other starts 12%
+   -> 'per': 24% (n=29), rank 2 of 6; median of other starts 12%
+   -> 'pro': 3% (n=34), rank 6 of 6; median of other starts 12%
+VOYNICH paragraphs, 1-glyph starts:  p:96%  r:96%  l:95%  y:93%  t:84%  d:80%  q:74%  k:72%  a:69%  o:67%  s:27%  c:0%
+   -> 'o': 67% (n=421), rank 9 of 11; median of other starts 84%
+   -> 'q': 74% (n=299), rank 7 of 11; median of other starts 84%
+VOYNICH paragraphs, 2-glyph starts:  al:100%  ol:97%  op:97%  so:89%  yt:83%  yk:77%  lk:74%  qo:71%  ot:68%  ok:63%  ke:63%  ch:57%  da:54%  sh:53%
+   -> 'qo': 71% (n=272), rank 8 of 17; median of other starts 63%
+   -> 'ot': 68% (n=91), rank 8 of 17; median of other starts 63%
+   -> 'ok': 63% (n=103), rank 8 of 17; median of other starts 63%
+
+o- rate: zodiac labels 77% | other labels 52% | paragraph line-first 14% | paragraph mid-line 21%
+al- rate: Quran words 15%

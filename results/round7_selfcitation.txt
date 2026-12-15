@@ -1,0 +1,12 @@
+text                 median words back to nearest earlier 1-letter variant: real | shuffled | ratio
+VOYNICH              43 | 66.0 | 0.65
+Hebrew (VA)          82.0 | 185.0 | 0.44
+Syriac               70.0 | 161 | 0.43
+Talmud (VA)          42 | 171.0 | 0.25
+Arabic Quran (VA)    112 | 185.0 | 0.61
+Latin Vulgate (VA)   98.0 | 256 | 0.38
+Latin herbals        338 | 424 | 0.8
+Czech 1613           81 | 193.0 | 0.42
+Middle English       30.0 | 73.0 | 0.41
+English KJV (VA)     25.0 | 67.0 | 0.37
+Greek NT (VA)        49 | 102.0 | 0.48

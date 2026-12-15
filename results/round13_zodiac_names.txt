@@ -1,0 +1,25 @@
+list sizes: {'VOYNICH zodiac labels': 298, 'VOYNICH paragraph words (control)': 38206, 'VOYNICH other labels (control)': 722, 'Latin saints, calendars (genitive)': 848, 'Latin Vulgate words (control)': 30000, 'Star names, Western Latinized': 200, 'Star names, Arabic translit.': 198, 'Star names, Arabic script (no vowels)': 74, 'Arabic Quran words (control)': 30000}
+
+list                                      distinct       len    len_cv    start1    start2      end1      end2    family shared_st shared_en
+VOYNICH zodiac labels                         0.87      5.87      0.26      0.77      0.28      0.48      0.16      0.58      0.80      0.90
+VOYNICH paragraph words (control)             0.81      5.05      0.39      0.23      0.17      0.40      0.18      0.65      0.61      0.89
+VOYNICH other labels (control)                0.89      5.28      0.42      0.52      0.17      0.38      0.14      0.44      0.63      0.82
+Latin saints, calendars (genitive)            0.65      6.92      0.31      0.12      0.08      0.52      0.14      0.05      0.31      0.85
+Latin Vulgate words (control)                 0.77      5.32      0.49      0.17      0.09      0.21      0.10      0.20      0.27      0.77
+Star names, Western Latinized                 0.62      6.60      0.32      0.36      0.25      0.23      0.07      0.09      0.39      0.73
+Star names, Arabic translit.                  0.52      6.46      0.30      0.67      0.34      0.18      0.15      0.08      0.67      0.65
+Star names, Arabic script (no vowels)         0.34      5.44      0.21      0.82      0.78      0.18      0.07      0.16      0.62      0.42
+Arabic Quran words (control)                  0.80      4.35      0.37      0.16      0.14      0.23      0.07      0.31      0.18      0.67
+
+NAME-LIST SHIFT = names minus ordinary text of the same script (what being a names list does):
+Voynich: zodiac labels - paragraph text      +0.06     +0.82     -0.12     +0.54     +0.11     +0.08     -0.02     -0.07     +0.19     +0.01
+Voynich: other labels - paragraph text       +0.08     +0.23     +0.03     +0.29     +0.00     -0.02     -0.04     -0.20     +0.02     -0.07
+Latin: saints - Vulgate                      -0.11     +1.60     -0.18     -0.04     -0.01     +0.31     +0.04     -0.15     +0.04     +0.08
+Latin: star names - Vulgate                  -0.14     +1.28     -0.17     +0.19     +0.16     +0.03     -0.03     -0.11     +0.11     -0.04
+Arabic: star names - Quran                   -0.47     +1.09     -0.16     +0.66     +0.65     -0.05     -0.01     -0.15     +0.44     -0.25
+
+most common starts/ends in zodiac labels: [('ot', 82), ('ok', 76), ('ch', 19), ('oe', 15), ('yk', 14), ('op', 11)] [('dy', 49), ('ar', 28), ('al', 26), ('ly', 25), ('in', 24), ('ey', 21)]
+saints sample: ['stephani', 'johannis', 'felicis', 'hilarii', 'marcelli', 'anthonii', 'prisce', 'fabiani', 'sebastiani', 'agnetis', 'vincentii', 'timothei', 'pauli', 'johannis', 'chrysostomi'] | stars: ['acamar', 'achernar', 'acrab', 'acubens', 'adhafera', 'adhara', 'adhil', 'adib'] ['akhir', 'aqrab', 'azzubana', 'addafirah', 'aladhara', 'adhdhayl', 'adhdhib', 'ayn'] ['اخر', 'عقرب', 'الزبانى', 'الضفيرة', 'العذارى', 'الذيل']
+
+zodiac labels starting o- (177 distinct): found in paragraph text as-is 53%, with o- removed 42% | ordinary o- words from the text, o- removed: 36%
+Arabic star names with al- (56): found in Quran as-is 0%, al- removed 5%

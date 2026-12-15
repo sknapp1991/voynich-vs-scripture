@@ -1,0 +1,5 @@
+zodiac pages with labels: {'f70v2': 30, 'f70v1': 14, 'f71r': 15, 'f71v': 15, 'f72r1': 15, 'f72r2': 29, 'f72r3': 30, 'f72v3': 30, 'f72v2': 30, 'f72v1': 30, 'f73r': 30, 'f73v': 30}
+zodiac page vs page: shared label words 3.8% (pairs 66)
+random label sets of 30: 6.3%
+label words on 3+ zodiac pages: [('otaly', 4), ('oky', 4), ('otal', 4), ('okeey', 4), ('otar', 3), ('okal', 3), ('okeody', 3)]
+distinct zodiac label words: 246 of 298 labels

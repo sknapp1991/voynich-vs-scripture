@@ -1,0 +1,407 @@
+{
+ "VOYNICH": {
+  "words": 15000,
+  "alphabet": 25,
+  "h1": 3.862,
+  "h2": 2.25,
+  "mean_len": 4.94,
+  "sd_len": 2.09,
+  "vocab": 4641,
+  "hapax": 0.729,
+  "top10_share": 0.13,
+  "repeat_pct": 0.787,
+  "near_repeat_pct": 4.4,
+  "types": 4641,
+  "pct_types_with_one_letter_shorter_sibling": 68.3,
+  "where_the_extra_letter_sits": {
+   "start": 33,
+   "end": 25,
+   "middle": 42
+  },
+  "doubles_x_random": 2.3
+ },
+ "Syriac | Peshitta (OT first)": {
+  "words": 15000,
+  "alphabet": 22,
+  "h1": 3.966,
+  "h2": 3.499,
+  "mean_len": 4.16,
+  "sd_len": 1.35,
+  "vocab": 4240,
+  "hapax": 0.579,
+  "top10_share": 0.115,
+  "repeat_pct": 0.26,
+  "near_repeat_pct": 0.733,
+  "types": 4240,
+  "pct_types_with_one_letter_shorter_sibling": 58.6,
+  "where_the_extra_letter_sits": {
+   "end": 24,
+   "middle": 27,
+   "start": 49
+  },
+  "doubles_x_random": 1.0
+ },
+ "Aramaic | Targum Onkelos (Torah)": {
+  "words": 15000,
+  "alphabet": 27,
+  "h1": 4.045,
+  "h2": 3.474,
+  "mean_len": 3.95,
+  "sd_len": 1.39,
+  "vocab": 4159,
+  "hapax": 0.605,
+  "top10_share": 0.135,
+  "repeat_pct": 0.127,
+  "near_repeat_pct": 1.133,
+  "types": 4159,
+  "pct_types_with_one_letter_shorter_sibling": 57.9,
+  "where_the_extra_letter_sits": {
+   "end": 23,
+   "start": 45,
+   "middle": 31
+  },
+  "doubles_x_random": 0.4
+ },
+ "Aramaic+Hebrew | Talmud (VA)": {
+  "words": 15000,
+  "alphabet": 27,
+  "h1": 4.086,
+  "h2": 3.586,
+  "mean_len": 3.83,
+  "sd_len": 1.46,
+  "vocab": 3804,
+  "hapax": 0.491,
+  "top10_share": 0.085,
+  "repeat_pct": 0.307,
+  "near_repeat_pct": 2.76,
+  "types": 3804,
+  "pct_types_with_one_letter_shorter_sibling": 58.9,
+  "where_the_extra_letter_sits": {
+   "start": 48,
+   "middle": 29,
+   "end": 23
+  },
+  "doubles_x_random": 1.6
+ },
+ "Hebrew | Masoretic, no marks (VA)": {
+  "words": 15000,
+  "alphabet": 27,
+  "h1": 4.09,
+  "h2": 3.467,
+  "mean_len": 4.01,
+  "sd_len": 1.38,
+  "vocab": 4634,
+  "hapax": 0.615,
+  "top10_share": 0.14,
+  "repeat_pct": 0.073,
+  "near_repeat_pct": 1.013,
+  "types": 4634,
+  "pct_types_with_one_letter_shorter_sibling": 59.3,
+  "where_the_extra_letter_sits": {
+   "start": 46,
+   "middle": 31,
+   "end": 22
+  },
+  "doubles_x_random": 0.2
+ },
+ "Hebrew | Mishnah (VA)": {
+  "words": 15000,
+  "alphabet": 27,
+  "h1": 4.135,
+  "h2": 3.516,
+  "mean_len": 3.96,
+  "sd_len": 1.36,
+  "vocab": 3994,
+  "hapax": 0.549,
+  "top10_share": 0.116,
+  "repeat_pct": 0.167,
+  "near_repeat_pct": 0.793,
+  "types": 3994,
+  "pct_types_with_one_letter_shorter_sibling": 54.1,
+  "where_the_extra_letter_sits": {
+   "start": 50,
+   "end": 21,
+   "middle": 29
+  },
+  "doubles_x_random": 0.6
+ },
+ "Arabic | Quran (VA)": {
+  "words": 15000,
+  "alphabet": 35,
+  "h1": 4.274,
+  "h2": 3.471,
+  "mean_len": 4.36,
+  "sd_len": 1.63,
+  "vocab": 4336,
+  "hapax": 0.635,
+  "top10_share": 0.179,
+  "repeat_pct": 0.007,
+  "near_repeat_pct": 0.46,
+  "types": 4336,
+  "pct_types_with_one_letter_shorter_sibling": 36.5,
+  "where_the_extra_letter_sits": {
+   "start": 49,
+   "middle": 26,
+   "end": 24
+  },
+  "doubles_x_random": 0.0
+ },
+ "Ge'ez | Meqabyan (VA)": {
+  "words": 15000,
+  "alphabet": 187,
+  "h1": 5.722,
+  "h2": 4.016,
+  "mean_len": 4.07,
+  "sd_len": 1.41,
+  "vocab": 6832,
+  "hapax": 0.74,
+  "top10_share": 0.117,
+  "repeat_pct": 0.027,
+  "near_repeat_pct": 0.147,
+  "types": 6832,
+  "pct_types_with_one_letter_shorter_sibling": 30.8,
+  "where_the_extra_letter_sits": {
+   "start": 62,
+   "end": 25,
+   "middle": 12
+  },
+  "doubles_x_random": 0.1
+ },
+ "Ge'ez | Sinodos (VA)": {
+  "skipped": "only 8712 words"
+ },
+ "Coptic | Bohairic NT": {
+  "words": 15000,
+  "alphabet": 31,
+  "h1": 4.245,
+  "h2": 3.413,
+  "mean_len": 5.33,
+  "sd_len": 2.59,
+  "vocab": 4567,
+  "hapax": 0.666,
+  "top10_share": 0.211,
+  "repeat_pct": 0.293,
+  "near_repeat_pct": 0.273,
+  "types": 4567,
+  "pct_types_with_one_letter_shorter_sibling": 25.0,
+  "where_the_extra_letter_sits": {
+   "start": 64,
+   "end": 16,
+   "middle": 20
+  },
+  "doubles_x_random": 0.4
+ },
+ "Coptic | NT (copcnt)": {
+  "words": 15000,
+  "alphabet": 32,
+  "h1": 4.19,
+  "h2": 3.341,
+  "mean_len": 4.39,
+  "sd_len": 2.3,
+  "vocab": 3425,
+  "hapax": 0.605,
+  "top10_share": 0.206,
+  "repeat_pct": 0.26,
+  "near_repeat_pct": 1.047,
+  "types": 3425,
+  "pct_types_with_one_letter_shorter_sibling": 31.9,
+  "where_the_extra_letter_sits": {
+   "start": 57,
+   "middle": 21,
+   "end": 22
+  },
+  "doubles_x_random": 0.4
+ },
+ "Latin | Vulgate (VA)": {
+  "words": 15000,
+  "alphabet": 27,
+  "h1": 4.083,
+  "h2": 3.353,
+  "mean_len": 5.35,
+  "sd_len": 2.6,
+  "vocab": 3941,
+  "hapax": 0.633,
+  "top10_share": 0.237,
+  "repeat_pct": 0.167,
+  "near_repeat_pct": 0.36,
+  "types": 3941,
+  "pct_types_with_one_letter_shorter_sibling": 18.0,
+  "where_the_extra_letter_sits": {
+   "start": 18,
+   "middle": 26,
+   "end": 56
+  },
+  "doubles_x_random": 0.1
+ },
+ "Latin | medieval herbals (Macer, Walahfrid)": {
+  "words": 15000,
+  "alphabet": 31,
+  "h1": 4.077,
+  "h2": 3.31,
+  "mean_len": 5.86,
+  "sd_len": 2.29,
+  "vocab": 4530,
+  "hapax": 0.605,
+  "top10_share": 0.12,
+  "repeat_pct": 0.0,
+  "near_repeat_pct": 0.22,
+  "types": 4530,
+  "pct_types_with_one_letter_shorter_sibling": 17.0,
+  "where_the_extra_letter_sits": {
+   "middle": 21,
+   "start": 15,
+   "end": 65
+  },
+  "doubles_x_random": null
+ },
+ "Latin | Pliny plant books (NH 20-26)": {
+  "words": 15000,
+  "alphabet": 46,
+  "h1": 4.039,
+  "h2": 3.316,
+  "mean_len": 5.9,
+  "sd_len": 2.72,
+  "vocab": 4918,
+  "hapax": 0.664,
+  "top10_share": 0.165,
+  "repeat_pct": 0.0,
+  "near_repeat_pct": 0.273,
+  "types": 4918,
+  "pct_types_with_one_letter_shorter_sibling": 16.6,
+  "where_the_extra_letter_sits": {
+   "middle": 19,
+   "end": 67,
+   "start": 14
+  },
+  "doubles_x_random": null
+ },
+ "Czech | Kralice 1613": {
+  "words": 15000,
+  "alphabet": 24,
+  "h1": 4.154,
+  "h2": 3.325,
+  "mean_len": 4.36,
+  "sd_len": 2.39,
+  "vocab": 3013,
+  "hapax": 0.542,
+  "top10_share": 0.189,
+  "repeat_pct": 0.027,
+  "near_repeat_pct": 0.913,
+  "types": 3013,
+  "pct_types_with_one_letter_shorter_sibling": 29.2,
+  "where_the_extra_letter_sits": {
+   "start": 17,
+   "end": 68,
+   "middle": 15
+  },
+  "doubles_x_random": 0.0
+ },
+ "Middle English | Wycliffe": {
+  "words": 15000,
+  "alphabet": 25,
+  "h1": 3.975,
+  "h2": 3.034,
+  "mean_len": 4.08,
+  "sd_len": 1.94,
+  "vocab": 1730,
+  "hapax": 0.498,
+  "top10_share": 0.318,
+  "repeat_pct": 0.06,
+  "near_repeat_pct": 0.56,
+  "types": 1730,
+  "pct_types_with_one_letter_shorter_sibling": 28.3,
+  "where_the_extra_letter_sits": {
+   "end": 49,
+   "start": 24,
+   "middle": 27
+  },
+  "doubles_x_random": 0.0
+ },
+ "Church Slavonic | Elizabeth 1757": {
+  "words": 15000,
+  "alphabet": 30,
+  "h1": 4.243,
+  "h2": 3.382,
+  "mean_len": 4.25,
+  "sd_len": 2.46,
+  "vocab": 3096,
+  "hapax": 0.559,
+  "top10_share": 0.241,
+  "repeat_pct": 0.1,
+  "near_repeat_pct": 0.893,
+  "types": 3096,
+  "pct_types_with_one_letter_shorter_sibling": 26.7,
+  "where_the_extra_letter_sits": {
+   "end": 66,
+   "start": 16,
+   "middle": 18
+  },
+  "doubles_x_random": 0.1
+ },
+ "Sanskrit | Gita (VA)": {
+  "skipped": "only 12380 words"
+ },
+ "Pali | Tipitaka (VA)": {
+  "words": 15000,
+  "alphabet": 21,
+  "h1": 3.918,
+  "h2": 2.76,
+  "mean_len": 7.6,
+  "sd_len": 4.13,
+  "vocab": 2631,
+  "hapax": 0.387,
+  "top10_share": 0.205,
+  "repeat_pct": 0.42,
+  "near_repeat_pct": 0.48,
+  "types": 2631,
+  "pct_types_with_one_letter_shorter_sibling": 12.3,
+  "where_the_extra_letter_sits": {
+   "end": 33,
+   "middle": 13,
+   "start": 54
+  },
+  "doubles_x_random": 0.5
+ },
+ "Greek | Tischendorf NT (VA)": {
+  "words": 15000,
+  "alphabet": 25,
+  "h1": 4.097,
+  "h2": 3.163,
+  "mean_len": 4.92,
+  "sd_len": 2.76,
+  "vocab": 3653,
+  "hapax": 0.663,
+  "top10_share": 0.207,
+  "repeat_pct": 0.04,
+  "near_repeat_pct": 0.367,
+  "types": 3653,
+  "pct_types_with_one_letter_shorter_sibling": 15.7,
+  "where_the_extra_letter_sits": {
+   "start": 22,
+   "end": 69,
+   "middle": 10
+  },
+  "doubles_x_random": 0.1
+ },
+ "English | KJV (VA)": {
+  "words": 15000,
+  "alphabet": 26,
+  "h1": 4.014,
+  "h2": 3.112,
+  "mean_len": 4.22,
+  "sd_len": 1.99,
+  "vocab": 2165,
+  "hapax": 0.524,
+  "top10_share": 0.374,
+  "repeat_pct": 0.047,
+  "near_repeat_pct": 0.38,
+  "types": 2165,
+  "pct_types_with_one_letter_shorter_sibling": 19.2,
+  "where_the_extra_letter_sits": {
+   "start": 27,
+   "end": 43,
+   "middle": 29
+  },
+  "doubles_x_random": 0.0
+ }
+}

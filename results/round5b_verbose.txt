@@ -1,0 +1,17 @@
+VOYNICH target: {'h2': 2.25, 'mean_len': 4.94, 'top10_share': 0.13, 'near_repeat_pct': 4.4, 'sib': 68.3, 'mid': 42}
+Czech 1613             vowel-less+loose, verbose 0%       dist  4.62  h2 3.30  len 2.79  top10 0.215  near 4.31  sib 76.4  mid 44
+Czech 1613             vowel-less+loose, verbose 30%      dist   3.4  h2 2.92  len 3.34  top10 0.215  near 3.80  sib 69.9  mid 39
+Czech 1613             vowel-less+loose, verbose 50%      dist  5.02  h2 2.62  len 4.04  top10 0.214  near 1.76  sib 49.6  mid 43
+Czech 1613             vowel-less+loose, verbose 70%      dist  5.41  h2 2.43  len 4.59  top10 0.217  near 1.50  sib 41.1  mid 33
+German 1912            vowel-less+loose, verbose 0%       dist  4.71  h2 3.11  len 3.28  top10 0.257  near 2.91  sib 69.7  mid 48
+German 1912            vowel-less+loose, verbose 30%      dist  4.71  h2 2.69  len 4.02  top10 0.258  near 2.07  sib 60.4  mid 40
+German 1912            vowel-less+loose, verbose 50%      dist  5.24  h2 2.53  len 4.73  top10 0.256  near 1.65  sib 45.4  mid 41
+German 1912            vowel-less+loose, verbose 70%      dist  7.07  h2 2.28  len 5.61  top10 0.258  near 0.62  sib 32.8  mid 32
+Latin Vulgate          vowel-less+loose, verbose 0%       dist  5.73  h2 3.24  len 3.44  top10 0.222  near 1.97  sib 67.1  mid 49
+Latin Vulgate          vowel-less+loose, verbose 30%      dist   5.4  h2 2.83  len 4.15  top10 0.221  near 1.57  sib 57.6  mid 39
+Latin Vulgate          vowel-less+loose, verbose 50%      dist  6.32  h2 2.55  len 5.06  top10 0.220  near 0.87  sib 43.8  mid 38
+Latin Vulgate          vowel-less+loose, verbose 70%      dist  6.83  h2 2.38  len 5.65  top10 0.220  near 0.70  sib 36.2  mid 28
+Middle English 1380s   vowel-less+loose, verbose 0%       dist  4.77  h2 2.85  len 2.78  top10 0.344  near 5.15  sib 78.1  mid 45
+Middle English 1380s   vowel-less+loose, verbose 30%      dist  3.92  h2 2.56  len 3.27  top10 0.341  near 3.91  sib 69.1  mid 37
+Middle English 1380s   vowel-less+loose, verbose 50%      dist  5.44  h2 2.35  len 4.17  top10 0.342  near 1.83  sib 56.7  mid 35
+Middle English 1380s   vowel-less+loose, verbose 70%      dist  6.49  h2 2.16  len 4.82  top10 0.342  near 1.24  sib 38.5  mid 29

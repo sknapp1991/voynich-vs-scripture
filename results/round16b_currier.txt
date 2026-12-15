@@ -1,0 +1,10 @@
+Currier lang | section | n | share of -ain (k=1) among k=1+2
+  A  herbal    1070  ain   15%
+  A  pharma     283  ain   15%
+  A  stars       76  ain   21%
+  A  text        40  ain   35%
+  B  bath       795  ain   54%
+  B  cosmo       89  ain   20%
+  B  herbal     475  ain   22%
+  B  stars     2002  ain   37%
+  B  text       310  ain   26%

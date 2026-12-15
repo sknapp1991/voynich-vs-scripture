@@ -1,0 +1,20 @@
+Voynich folios with candidates and text: 121; candidate names per folio: avg 12; MINC 3; window 8 words
+
+KNOWN HERBAL (Macer, enciphered with a fake key) - best single key:
+  Macer TRUE (real name + 11 decoys) trial 0                  28/77  (36%)
+  Macer FALSE (only wrong names, 12) trial 0                  24/77  (31%)
+  Macer TRUE (real name + 11 decoys) trial 1                  22/77  (29%)
+  Macer FALSE (only wrong names, 12) trial 1                  20/77  (26%)
+  Macer TRUE (real name + 11 decoys) trial 2                  22/77  (29%)
+  Macer FALSE (only wrong names, 12) trial 2                  22/77  (29%)
+  under the REAL key (not searched): TRUE lists 40/77, FALSE lists 3/77
+  under the REAL key (not searched): TRUE lists 39/77, FALSE lists 5/77
+  under the REAL key (not searched): TRUE lists 39/77, FALSE lists 5/77
+
+VOYNICH - best single key:
+  Voynich REAL candidates (all published IDs, all names)      14/121  (12%)
+  Voynich SHUFFLED candidates (wrong pages) trial 0           15/121  (12%)
+  Voynich SHUFFLED candidates (wrong pages) trial 1           14/121  (12%)
+  Voynich SHUFFLED candidates (wrong pages) trial 2           15/121  (12%)
+  Voynich SHUFFLED candidates (wrong pages) trial 3           10/121  (8%)
+  Voynich SHUFFLED candidates (wrong pages) trial 4           12/121  (10%)

@@ -1,0 +1,10 @@
+Hebrew MT (no marks)   fit 1.66: output words standing for >1 source word: 22% of types, 69% of tokens; glyphs/letters 1.07
+   sample: ם3 Y ו4 י2ן2 Uה2 י2 חו4ך מYו4ח2 <- אדם שת אנוש קינן מהללאל ירד חנוך מתושלח
+Latin Vulgate          fit 1.8: output words standing for >1 source word: 20% of types, 70% of tokens; glyphs/letters 0.77
+   sample: a3Qa3m s3 s3 a3a3 ma3a3 ja3rQ  ma3u4s3a33 <- adam seth enos cainan malaleel jared henoch mathusale
+Czech 1613             fit 2.17: output words standing for >1 source word: 26% of types, 74% of tokens; glyphs/letters 0.91
+   sample: d p1o2yJ yvo2l1 M de2be2  e2 e2e22 <- na pocatku stvoril buh nebe a zemi zeme
+German 1912            fit 2.22: output words standing for >1 source word: 22% of types, 64% of tokens; glyphs/letters 0.95
+   sample: 2jm2 e2h e2n2 e2n2n2 m2he2e2 j2Ye2j he2n2h m2e2hh2 <- adam seth enos kenan mahalaleel jared henoch methusalah
+English KJV            fit 2.96: output words standing for >1 source word: 15% of types, 62% of tokens; glyphs/letters 0.82
+   sample: e Bh3e3Ch3 e3sh3 e3 eh3lFe3e3l te3Ye3 h3e3h3 ee3th3se3Fh33 <- adam sheth enosh kenan mahalaleel jered henoch methuselah

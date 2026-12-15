@@ -1,0 +1,8 @@
+Voynich paragraph lines: 4130, avg 8 words/line; median 94 words/page; 1020 labels
+
+share that look like a cut-off common word: first 1.5 | middle 0.9 | last 1.1
+last-letter of line-final words {'y': 39, 'm': 16, 'n': 15, 'l': 11, 'r': 9, 's': 3}
+last-letter of middle words     {'y': 42, 'l': 17, 'n': 16, 'r': 15, 'o': 3, 's': 3}
+first-letter of line-first words {'d': 15, 's': 15, 'y': 15, 'o': 14, 'q': 13, 't': 10}
+first-letter of middle words     {'o': 21, 'c': 21, 'q': 17, 's': 12, 'd': 7, 'a': 6}
+distinct-word share: first 0.45 middle 0.2 last 0.45

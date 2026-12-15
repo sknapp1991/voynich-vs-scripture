@@ -1,0 +1,20 @@
+Voynich paragraph lines: 4130, avg 8 words/line; median 94 words/page; 1020 labels
+
+A) word-break agreement (F1 %): letters-only guess vs written spaces
+  VOYNICH                          58.4
+  Hebrew (VA verses)               58.9
+  Arabic Quran (VA verses)         58.9
+  Latin Vulgate (VA verses)        61.9
+  Greek NT (VA verses)             63.1
+  English KJV (VA verses)          74.1
+  Syriac (8-word lines)            50.3
+  Czech 1613 (8-word lines)        56.9
+  Middle English (8-word lines)    71.2
+
+B) lines with the SAME first word: shared rest-of-line words vs random line pairs (%, %, ratio)
+  VOYNICH lines                    (1.92, 1.29, 1.49)
+  Hebrew (VA verses)               (5.45, 1.75, 3.11)
+  Arabic Quran (VA verses)         (4.66, 2.6, 1.79)
+  Latin Vulgate (VA verses)        (5.67, 3.61, 1.57)
+  Greek NT (VA verses)             (5.11, 3.72, 1.37)
+  English KJV (VA verses)          (10.17, 7.36, 1.38)

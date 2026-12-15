@@ -1,0 +1,477 @@
+{
+ "pairs": [
+  [
+   "ano",
+   "אנו",
+   "Arugat ha-bosem"
+  ],
+  [
+   "daleko",
+   "דלוקו",
+   "Arugat ha-bosem"
+  ],
+  [
+   "dalek",
+   "דלוק",
+   "Arugat ha-bosem"
+  ],
+  [
+   "chvoštišče",
+   "חבושתישצי",
+   "Arugat ha-bosem"
+  ],
+  [
+   "loket",
+   "לוקיט",
+   "Arugat ha-bosem"
+  ],
+  [
+   "lokte",
+   "לוקטי",
+   "Arugat ha-bosem"
+  ],
+  [
+   "lopata",
+   "לופטא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "lopatka",
+   "לופיטקא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "mast",
+   "מסט",
+   "Arugat ha-bosem"
+  ],
+  [
+   "oružie",
+   "אורוזי",
+   "Arugat ha-bosem"
+  ],
+  [
+   "osvietitisa",
+   "אוסביטיטיסא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "ot",
+   "אוט",
+   "Arugat ha-bosem"
+  ],
+  [
+   "po",
+   "פו",
+   "Arugat ha-bosem"
+  ],
+  [
+   "povědán",
+   "פובידן",
+   "Arugat ha-bosem"
+  ],
+  [
+   "povědáno",
+   "פובידנו",
+   "Arugat ha-bosem"
+  ],
+  [
+   "prut",
+   "פרוט",
+   "Arugat ha-bosem"
+  ],
+  [
+   "rataj",
+   "רטיי",
+   "Arugat ha-bosem"
+  ],
+  [
+   "sa",
+   "סא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "suk",
+   "סוק",
+   "Arugat ha-bosem"
+  ],
+  [
+   "to",
+   "טו",
+   "Arugat ha-bosem"
+  ],
+  [
+   "vidla",
+   "וידלא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "vidle",
+   "וידלי",
+   "Arugat ha-bosem"
+  ],
+  [
+   "zasa",
+   "זסא",
+   "Arugat ha-bosem"
+  ],
+  [
+   "okol",
+   "אוקול",
+   "Mahzor Nuremberg"
+  ],
+  [
+   "pochodňa",
+   "פוחודנא",
+   "Mahzor Nuremberg"
+  ],
+  [
+   "znak",
+   "זנק",
+   "Mahzor Nuremberg"
+  ],
+  [
+   "bamvelna",
+   "במוילנא",
+   "Or Zarua"
+  ],
+  [
+   "bělmo",
+   "בילמו",
+   "Or Zarua"
+  ],
+  [
+   "belcha",
+   "בילחא",
+   "Or Zarua"
+  ],
+  [
+   "bilchy",
+   "בילחי",
+   "Or Zarua"
+  ],
+  [
+   "črěp",
+   "צריף",
+   "Or Zarua"
+  ],
+  [
+   "ež",
+   "איש",
+   "Or Zarua"
+  ],
+  [
+   "gnój",
+   "גנוי",
+   "Or Zarua"
+  ],
+  [
+   "jelito",
+   "ייליטו",
+   "Or Zarua"
+  ],
+  [
+   "konopie",
+   "קונופי",
+   "Or Zarua"
+  ],
+  [
+   "kláda",
+   "כלדא",
+   "Or Zarua"
+  ],
+  [
+   "kopyto",
+   "קופיטו",
+   "Or Zarua"
+  ],
+  [
+   "kraboška",
+   "קרבושקא",
+   "Or Zarua"
+  ],
+  [
+   "květný",
+   "קויטני",
+   "Or Zarua"
+  ],
+  [
+   "led",
+   "ליד",
+   "Or Zarua"
+  ],
+  [
+   "ladviena",
+   "לדויינא",
+   "Or Zarua"
+  ],
+  [
+   "makovica",
+   "מקוביצה",
+   "Or Zarua"
+  ],
+  [
+   "metla",
+   "מיטלא",
+   "Or Zarua"
+  ],
+  [
+   "motovúz",
+   "מוטובוז",
+   "Or Zarua"
+  ],
+  [
+   "motyka",
+   "מוטיקא",
+   "Or Zarua"
+  ],
+  [
+   "myška",
+   "מישקא",
+   "Or Zarua"
+  ],
+  [
+   "ožeg",
+   "אושג",
+   "Or Zarua"
+  ],
+  [
+   "pata",
+   "פטא",
+   "Or Zarua"
+  ],
+  [
+   "pazucha",
+   "פזוחא",
+   "Or Zarua"
+  ],
+  [
+   "pilt",
+   "פילט",
+   "Or Zarua"
+  ],
+  [
+   "pometlo",
+   "פומיטלו",
+   "Or Zarua"
+  ],
+  [
+   "syrovádka",
+   "סרובדקא",
+   "Or Zarua"
+  ],
+  [
+   "škrovada",
+   "אשקרובדא",
+   "Or Zarua"
+  ],
+  [
+   "štět",
+   "שטיט",
+   "Or Zarua"
+  ],
+  [
+   "věnec",
+   "ויניץ",
+   "Or Zarua"
+  ],
+  [
+   "veš",
+   "ויש",
+   "Or Zarua"
+  ],
+  [
+   "zákova",
+   "זקובא",
+   "Or Zarua"
+  ],
+  [
+   "zápona",
+   "זפונא",
+   "Or Zarua"
+  ],
+  [
+   "putěc",
+   "פוטיץ",
+   "Pronk 2018 (OZ/AB)"
+  ]
+ ],
+ "rules": {
+  "a initial": {
+   "א": 1
+  },
+  "n": {
+   "נ": 12
+  },
+  "o final": {
+   "ו": 9
+  },
+  "d": {
+   "ד": 12
+  },
+  "a medial": {
+   "-": 20,
+   "י": 2
+  },
+  "l": {
+   "ל": 20
+  },
+  "e medial": {
+   "ו": 2,
+   "י": 19,
+   "-": 1
+  },
+  "k": {
+   "ק": 19,
+   "כ": 1
+  },
+  "ch": {
+   "ח": 5
+  },
+  "v": {
+   "ב": 9,
+   "ו": 7
+  },
+  "o medial": {
+   "ו": 24
+  },
+  "š": {
+   "ש": 7
+  },
+  "t": {
+   "ת": 1,
+   "ט": 23
+  },
+  "i medial": {
+   "י": 13,
+   "-": 4
+  },
+  "č": {
+   "צ": 2
+  },
+  "e final": {
+   "י": 5
+  },
+  "p": {
+   "פ": 16
+  },
+  "a final": {
+   "א": 21,
+   "ה": 1
+  },
+  "m": {
+   "מ": 9
+  },
+  "s": {
+   "ס": 7
+  },
+  "o initial": {
+   "ו": 5
+  },
+  "r": {
+   "ר": 7
+  },
+  "u medial": {
+   "ו": 6
+  },
+  "ž": {
+   "ז": 1,
+   "ש": 2
+  },
+  "j": {
+   "י": 3
+  },
+  "z": {
+   "ז": 6
+  },
+  "b": {
+   "ב": 5
+  },
+  "i final": {
+   "י": 2
+  },
+  "e initial": {
+   "י": 1
+  },
+  "g": {
+   "ג": 2
+  },
+  "c": {
+   "צ": 3
+  }
+ },
+ "results": {
+  "as written (diacritics stripped)": {
+   "dist": 7.73,
+   "h2": 3.325,
+   "mean_len": 4.36,
+   "top10_share": 0.189,
+   "near_repeat_pct": 0.913,
+   "sib": 29.2,
+   "mid": 15
+  },
+  "plain vowel-less (round 5 A)": {
+   "dist": 4.64,
+   "h2": 3.238,
+   "mean_len": 2.71,
+   "top10_share": 0.225,
+   "near_repeat_pct": 4.387,
+   "sib": 72.1,
+   "mid": 30
+  },
+  "round 11 guessed Knaanic": {
+   "dist": 5.41,
+   "h2": 3.213,
+   "mean_len": 3.51,
+   "top10_share": 0.224,
+   "near_repeat_pct": 2.3,
+   "sib": 54.5,
+   "mid": 31
+  },
+  "REAL Knaanic, most-common rule": {
+   "dist": 6.22,
+   "h2": 3.072,
+   "mean_len": 4.17,
+   "top10_share": 0.197,
+   "near_repeat_pct": 1.34,
+   "sib": 43.4,
+   "mid": 33
+  },
+  "REAL Knaanic, rules as observed (mixed)": {
+   "dist": 6.24,
+   "h2": 3.179,
+   "mean_len": 4.11,
+   "top10_share": 0.184,
+   "near_repeat_pct": 1.327,
+   "sib": 50.0,
+   "mid": 42
+  },
+  "REAL Knaanic + loose": {
+   "dist": 6.45,
+   "h2": 3.235,
+   "mean_len": 4.22,
+   "top10_share": 0.178,
+   "near_repeat_pct": 1.253,
+   "sib": 53.5,
+   "mid": 54
+  },
+  "Knaanic consonants only (22 slots)": {
+   "dist": 5.49,
+   "h2": 3.178,
+   "mean_len": 2.57,
+   "top10_share": 0.234,
+   "near_repeat_pct": 6.167,
+   "sib": 77.5,
+   "mid": 33
+  },
+  "same + aleph for an initial vowel": {
+   "dist": 4.67,
+   "h2": 3.174,
+   "mean_len": 2.67,
+   "top10_share": 0.236,
+   "near_repeat_pct": 5.02,
+   "sib": 74.5,
+   "mid": 32
+  }
+ }
+}

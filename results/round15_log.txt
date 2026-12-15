@@ -1,0 +1,60 @@
+Voynich half A (fit): {'h2': 2.12, 'mean_len': 5.05, 'top10': 0.12, 'near': 3.39, 'sib': 72.97, 'mid': 42.76, 'lf': 7.96, 'll': 14.04}
+Voynich half B (held out): {'h2': 2.11, 'mean_len': 5.09, 'top10': 0.13, 'near': 3.26, 'sib': 71.44, 'mid': 42.93, 'lf': 8.04, 'll': 14.48}
+distance A<->B (how far the two halves sit from each other): 0.3
+Czech 1613             as written: dist to A 8.03
+Latin Vulgate          as written: dist to A 9.10
+German 1912            as written: dist to A 8.74
+Hebrew MT (no marks)   as written: dist to A 7.42
+English KJV            as written: dist to A 9.76
+  run done: Czech 1613 seed 1000 fit 2.42
+  run done: Czech 1613 seed 1018 fit 2.17
+  run done: Czech 1613 seed 1036 fit 2.69
+  run done: Czech 1613 seed 1054 fit 2.36
+  run done: Czech 1613 seed 1072 fit 2.45
+  run done: Latin Vulgate seed 1005 fit 2.33
+  run done: Latin Vulgate seed 1023 fit 2.54
+  run done: Latin Vulgate seed 1041 fit 1.8
+  run done: Latin Vulgate seed 1059 fit 2.35
+  run done: Latin Vulgate seed 1077 fit 2.26
+  run done: German 1912 seed 1010 fit 2.63
+  run done: German 1912 seed 1028 fit 2.57
+  run done: German 1912 seed 1046 fit 2.27
+  run done: German 1912 seed 1064 fit 2.67
+  run done: German 1912 seed 1082 fit 2.22
+  run done: Hebrew MT (no marks) seed 1015 fit 1.88
+  run done: Hebrew MT (no marks) seed 1033 fit 1.81
+  run done: Hebrew MT (no marks) seed 1051 fit 2.01
+  run done: Hebrew MT (no marks) seed 1069 fit 1.92
+  run done: Hebrew MT (no marks) seed 1087 fit 1.66
+  run done: English KJV seed 1020 fit 3.49
+  run done: English KJV seed 1038 fit 2.96
+  run done: English KJV seed 1056 fit 3.16
+  run done: English KJV seed 1074 fit 3.62
+  run done: English KJV seed 1092 fit 3.48
+
+text                   fit(A) holdout(B)  vowel-drop vowel-keep cons-drop merge split vary keepfirst start end glyphs  | h2 len sib near lf ll
+Hebrew MT (no marks)     1.66     1.66       25%      0%     30%    7%   33%  15% False  False True    24  | 2.23 4.46 75 3.2 4 15
+Latin Vulgate             1.8     1.76       50%      0%     33%   19%   22%   7% False  False True    19  | 2.16 4.9 71 3.4 4 16
+Hebrew MT (no marks)     1.81     1.85       25%     25%     26%   15%   30%  15% False  False True    24  | 2.39 4.52 73 3.3 4 14
+Hebrew MT (no marks)     1.88     1.92       25%      0%     30%   30%   26%  11% False  False True    22  | 2.26 4.44 74 3.4 4 14
+Hebrew MT (no marks)     1.92     1.85        0%      0%     39%   15%   33%  11% False  False True    22  | 2.25 4.58 74 3.0 4 15
+Hebrew MT (no marks)     2.01      2.0       25%      0%     35%   22%   22%  11% False  False True    21  | 2.21 4.4 78 3.1 3 16
+Czech 1613               2.17     2.15       50%      0%     33%   12%   29%   8% False  False True    16  | 2.21 4.5 68 3.3 3 15
+German 1912              2.22      2.2       50%      0%     47%   16%   20%   8% False  True  True    14  | 2.23 4.73 76 3.1 12 13
+Latin Vulgate            2.26     2.27       50%      0%     38%   19%   19%  11% False  False True    19  | 2.27 4.51 74 3.5 3 15
+German 1912              2.27     2.25       33%      0%     47%   12%   16%  16% False  False True    18  | 2.22 4.58 69 3.4 3 16
+Latin Vulgate            2.33     2.33       33%      0%     29%   19%   30%  11% False  False True    21  | 2.19 4.79 70 3.5 3 14
+Latin Vulgate            2.35      2.3       50%      0%     29%   11%   19%  22% False  False True    24  | 2.3 4.71 64 3.1 3 14
+Czech 1613               2.36     2.29       67%      0%     28%   12%   25%  12% False  False True    15  | 2.26 4.55 63 3.1 3 15
+Czech 1613               2.42     2.35       50%      0%     33%   17%   25%  17% False  False True    21  | 2.26 4.69 62 3.2 4 15
+Czech 1613               2.45     2.46       33%      0%     50%    8%   21%   8% False  False True    15  | 2.2 4.39 70 3.5 3 15
+Latin Vulgate            2.54     2.53       33%      0%     43%   22%   19%   7% False  False True    18  | 2.3 4.66 64 3.6 3 15
+German 1912              2.57     2.55       50%     17%     42%   12%   20%  16% False  False True    19  | 2.26 4.54 60 3.5 3 15
+German 1912              2.63     2.55       33%     33%     42%    4%   20%  12% False  True  True    18  | 2.21 4.72 70 3.1 13 14
+German 1912              2.67     2.64       33%     17%     53%   12%   12%  20% False  False True    18  | 2.15 4.84 68 3.4 2 15
+Czech 1613               2.69     2.68       17%      0%     33%   12%   21%  17% False  False True    18  | 2.31 4.76 57 3.6 3 15
+English KJV              2.96      2.9       67%      0%     35%   12%   19%  15% False  False True    19  | 2.32 4.45 65 3.5 3 17
+English KJV              3.16     3.01       33%      0%     35%   19%   27%  19% False  False True    20  | 2.31 4.66 61 2.9 3 17
+English KJV              3.48     3.43       50%      0%     30%    8%   31%  23% False  True  True    23  | 2.21 4.98 61 3.5 12 13
+English KJV              3.49     3.45       17%      0%     35%   19%   31%  15% False  True  True    23  | 2.22 5.0 63 3.5 13 12
+English KJV              3.62     3.59       33%     17%     40%   15%   19%  19% False  False True    21  | 2.36 4.36 57 3.7 3 15

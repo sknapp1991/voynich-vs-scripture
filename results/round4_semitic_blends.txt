@@ -1,0 +1,13 @@
+corpus                                             words   h2    len   top10  rep%  near%  sibling%  where(s/m/e)  dbl-x
+VOYNICH                                            38206   2.25  4.94  0.130  0.79  4.40   68.3    33/42/25     2.3
+Akkadian (Neo-Assyrian letters, vowels written)    16218   2.88  4.86  0.337  0.33  0.59   19.3    32/31/36     0.2
+Maltese (Semitic in Latin letters)                 18306   3.44  4.86  0.249  0.06  1.73   18.3    32/17/50     0.1
+Amharic NT (Ethiopic script)                       93176   3.98  3.90  0.092  0.07  0.25   34.0    33/13/54     0.4
+Yiddish NT (German in Hebrew letters)              190160  3.05  4.14  0.251  0.08  1.17   24.9    17/30/53     0.1
+Hebrew Biblical, as written                        45166   3.47  4.01  0.140  0.07  1.01   59.3    46/31/22     0.2
+Hebrew Biblical, older-style fewer vowel letters   45166   3.42  3.53  0.143  0.09  1.33   73.0    39/40/21     0.3
+Hebrew Mishnaic (~200 AD)                          45508   3.52  3.96  0.116  0.17  0.79   54.1    50/29/21     0.6
+Hebrew modern (eBible heb)                         415143  3.44  3.76  0.147  0.17  0.74   62.2    41/35/24     0.4
+English 1380s Wycliffe                             232282  3.03  4.08  0.318  0.06  0.56   28.3    24/27/49     0.0
+English 1611/1769 KJV                              45802   3.11  4.22  0.374  0.05  0.38   19.2    27/29/43     0.0
+English modern WEB                                 45648   3.17  4.27  0.338  0.31  0.39   18.8    26/25/48     0.1

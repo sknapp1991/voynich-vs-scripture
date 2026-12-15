@@ -1,0 +1,13 @@
+VOYNICH                neighbor link (% beyond shuffled): 4.2
+Hebrew (VA)            neighbor link (% beyond shuffled): 2.0
+Syriac                 neighbor link (% beyond shuffled): 2.5
+Aramaic Onkelos        neighbor link (% beyond shuffled): 3.1
+Talmud (VA)            neighbor link (% beyond shuffled): 1.8
+Arabic Quran (VA)      neighbor link (% beyond shuffled): 3.1
+Latin Vulgate (VA)     neighbor link (% beyond shuffled): 1.4
+Latin herbals          neighbor link (% beyond shuffled): 3.6
+Greek NT (VA)          neighbor link (% beyond shuffled): 1.8
+Czech 1613             neighbor link (% beyond shuffled): 1.4
+Middle English         neighbor link (% beyond shuffled): 2.8
+English KJV (VA)       neighbor link (% beyond shuffled): 4.5
+Coptic                 neighbor link (% beyond shuffled): 4.9

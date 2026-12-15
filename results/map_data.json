@@ -1,0 +1,453 @@
+{
+ "words_per_text": 15000,
+ "measures": [
+  "h2",
+  "len",
+  "top10",
+  "near",
+  "families",
+  "middle"
+ ],
+ "explained": [
+  0.424,
+  0.308
+ ],
+ "axis1": {
+  "h2": -0.14,
+  "len": -0.31,
+  "top10": -0.22,
+  "near": 0.52,
+  "families": 0.56,
+  "middle": 0.51
+ },
+ "axis2": {
+  "h2": -0.69,
+  "len": 0.33,
+  "top10": 0.49,
+  "near": 0.24,
+  "families": -0.25,
+  "middle": 0.26
+ },
+ "rows": [
+  {
+   "name": "Voynich manuscript",
+   "group": "Voynich",
+   "va": false,
+   "m": {
+    "h2": 2.25,
+    "len": 4.94,
+    "top10": 13.0,
+    "near": 4.4,
+    "families": 68.3,
+    "middle": 42
+   },
+   "x": 5.233,
+   "y": 2.886
+  },
+  {
+   "name": "Syriac | Peshitta (OT first)",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": false,
+   "m": {
+    "h2": 3.499,
+    "len": 4.16,
+    "top10": 11.5,
+    "near": 0.733,
+    "families": 58.6,
+    "middle": 27
+   },
+   "x": 1.473,
+   "y": -1.522
+  },
+  {
+   "name": "Aramaic | Targum Onkelos (Torah)",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": false,
+   "m": {
+    "h2": 3.474,
+    "len": 3.95,
+    "top10": 13.5,
+    "near": 1.133,
+    "families": 57.9,
+    "middle": 31
+   },
+   "x": 2.003,
+   "y": -1.173
+  },
+  {
+   "name": "Aramaic+Hebrew | Talmud",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": true,
+   "m": {
+    "h2": 3.586,
+    "len": 3.83,
+    "top10": 8.5,
+    "near": 2.76,
+    "families": 58.9,
+    "middle": 29
+   },
+   "x": 3.012,
+   "y": -1.399
+  },
+  {
+   "name": "Hebrew | Masoretic, no marks",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": true,
+   "m": {
+    "h2": 3.467,
+    "len": 4.01,
+    "top10": 14.0,
+    "near": 1.013,
+    "families": 59.3,
+    "middle": 31
+   },
+   "x": 1.946,
+   "y": -1.158
+  },
+  {
+   "name": "Hebrew | Mishnah",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": true,
+   "m": {
+    "h2": 3.516,
+    "len": 3.96,
+    "top10": 11.6,
+    "near": 0.793,
+    "families": 54.1,
+    "middle": 29
+   },
+   "x": 1.556,
+   "y": -1.476
+  },
+  {
+   "name": "Arabic | Quran",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": true,
+   "m": {
+    "h2": 3.471,
+    "len": 4.36,
+    "top10": 17.9,
+    "near": 0.46,
+    "families": 36.5,
+    "middle": 26
+   },
+   "x": 0.217,
+   "y": -0.755
+  },
+  {
+   "name": "Ge'ez | Meqabyan",
+   "group": "Other scripts (Ge'ez, Coptic, Indic)",
+   "va": true,
+   "m": {
+    "h2": 4.016,
+    "len": 4.07,
+    "top10": 11.7,
+    "near": 0.147,
+    "families": 30.8,
+    "middle": 12
+   },
+   "x": -1.09,
+   "y": -2.881
+  },
+  {
+   "name": "Coptic | Bohairic NT",
+   "group": "Other scripts (Ge'ez, Coptic, Indic)",
+   "va": false,
+   "m": {
+    "h2": 3.413,
+    "len": 5.33,
+    "top10": 21.1,
+    "near": 0.273,
+    "families": 25.0,
+    "middle": 20
+   },
+   "x": -1.156,
+   "y": -0.124
+  },
+  {
+   "name": "Coptic | NT (copcnt)",
+   "group": "Other scripts (Ge'ez, Coptic, Indic)",
+   "va": false,
+   "m": {
+    "h2": 3.341,
+    "len": 4.39,
+    "top10": 20.6,
+    "near": 1.047,
+    "families": 31.9,
+    "middle": 21
+   },
+   "x": 0.027,
+   "y": -0.249
+  },
+  {
+   "name": "Latin | Vulgate",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.353,
+    "len": 5.35,
+    "top10": 23.7,
+    "near": 0.36,
+    "families": 18.0,
+    "middle": 26
+   },
+   "x": -0.988,
+   "y": 0.514
+  },
+  {
+   "name": "Latin | medieval herbals (Macer, Walahfrid)",
+   "group": "European alphabets",
+   "va": false,
+   "m": {
+    "h2": 3.31,
+    "len": 5.86,
+    "top10": 12.0,
+    "near": 0.22,
+    "families": 17.0,
+    "middle": 21
+   },
+   "x": -1.314,
+   "y": -0.097
+  },
+  {
+   "name": "Latin | Pliny plant books (NH 20-26)",
+   "group": "European alphabets",
+   "va": false,
+   "m": {
+    "h2": 3.316,
+    "len": 5.9,
+    "top10": 16.5,
+    "near": 0.273,
+    "families": 16.6,
+    "middle": 19
+   },
+   "x": -1.577,
+   "y": 0.13
+  },
+  {
+   "name": "Czech | Kralice 1613",
+   "group": "European alphabets",
+   "va": false,
+   "m": {
+    "h2": 3.325,
+    "len": 4.36,
+    "top10": 18.9,
+    "near": 0.913,
+    "families": 29.2,
+    "middle": 15
+   },
+   "x": -0.502,
+   "y": -0.537
+  },
+  {
+   "name": "Middle English | Wycliffe",
+   "group": "European alphabets",
+   "va": false,
+   "m": {
+    "h2": 3.034,
+    "len": 4.08,
+    "top10": 31.8,
+    "near": 0.56,
+    "families": 28.3,
+    "middle": 27
+   },
+   "x": -0.034,
+   "y": 1.081
+  },
+  {
+   "name": "Church Slavonic | Elizabeth 1757",
+   "group": "European alphabets",
+   "va": false,
+   "m": {
+    "h2": 3.382,
+    "len": 4.25,
+    "top10": 24.1,
+    "near": 0.893,
+    "families": 26.7,
+    "middle": 18
+   },
+   "x": -0.516,
+   "y": -0.246
+  },
+  {
+   "name": "Pali | Tipitaka",
+   "group": "Other scripts (Ge'ez, Coptic, Indic)",
+   "va": true,
+   "m": {
+    "h2": 2.76,
+    "len": 7.6,
+    "top10": 20.5,
+    "near": 0.48,
+    "families": 12.3,
+    "middle": 13
+   },
+   "x": -2.557,
+   "y": 2.146
+  },
+  {
+   "name": "Greek | Tischendorf NT",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.163,
+    "len": 4.92,
+    "top10": 20.7,
+    "near": 0.367,
+    "families": 15.7,
+    "middle": 10
+   },
+   "x": -1.853,
+   "y": 0.027
+  },
+  {
+   "name": "English | KJV",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.112,
+    "len": 4.22,
+    "top10": 37.4,
+    "near": 0.38,
+    "families": 19.2,
+    "middle": 29
+   },
+   "x": -0.564,
+   "y": 1.48
+  },
+  {
+   "name": "Yiddish | Bible (eBible)",
+   "group": "Hebrew-letter and Arabic-letter texts",
+   "va": false,
+   "m": {
+    "h2": 3.051,
+    "len": 4.14,
+    "top10": 25.1,
+    "near": 1.173,
+    "families": 24.9,
+    "middle": 30
+   },
+   "x": 0.575,
+   "y": 0.991
+  },
+  {
+   "name": "Amharic | Bible (eBible)",
+   "group": "Other scripts (Ge'ez, Coptic, Indic)",
+   "va": false,
+   "m": {
+    "h2": 3.985,
+    "len": 3.9,
+    "top10": 9.2,
+    "near": 0.247,
+    "families": 34.0,
+    "middle": 13
+   },
+   "x": -0.701,
+   "y": -3.025
+  },
+  {
+   "name": "Spanish | Reina-Valera 1909",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.122,
+    "len": 4.23,
+    "top10": 35.8,
+    "near": 1.267,
+    "families": 21.7,
+    "middle": 25
+   },
+   "x": -0.186,
+   "y": 1.429
+  },
+  {
+   "name": "French | Louis Segond 1910",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.219,
+    "len": 4.33,
+    "top10": 30.3,
+    "near": 0.88,
+    "families": 20.0,
+    "middle": 21
+   },
+   "x": -0.685,
+   "y": 0.712
+  },
+  {
+   "name": "Italian | Riveduta (Luzzi)",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.219,
+    "len": 4.64,
+    "top10": 24.3,
+    "near": 1.28,
+    "families": 18.3,
+    "middle": 29
+   },
+   "x": 0.096,
+   "y": 0.894
+  },
+  {
+   "name": "Portuguese | Bíblia Livre",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.078,
+    "len": 4.23,
+    "top10": 31.9,
+    "near": 1.433,
+    "families": 24.7,
+    "middle": 27
+   },
+   "x": 0.283,
+   "y": 1.353
+  },
+  {
+   "name": "German | Lutherbibel 1912",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.167,
+    "len": 4.82,
+    "top10": 24.4,
+    "near": 0.267,
+    "families": 28.8,
+    "middle": 18
+   },
+   "x": -0.957,
+   "y": 0.25
+  },
+  {
+   "name": "Russian | Синодальный перевод (Synodal)",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.498,
+    "len": 4.87,
+    "top10": 21.5,
+    "near": 1.2,
+    "families": 21.2,
+    "middle": 14
+   },
+   "x": -1.021,
+   "y": -0.363
+  },
+  {
+   "name": "Greek | Septuagint (OT) + Textus Receptus ",
+   "group": "European alphabets",
+   "va": true,
+   "m": {
+    "h2": 3.146,
+    "len": 4.82,
+    "top10": 30.4,
+    "near": 0.327,
+    "families": 21.2,
+    "middle": 27
+   },
+   "x": -0.718,
+   "y": 1.113
+  }
+ ]
+}

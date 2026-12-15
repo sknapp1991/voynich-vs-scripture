@@ -1,0 +1,44 @@
+Voynich paragraph lines: 4130, avg 8 words/line; median 94 words/page; 1020 labels
+
+TEST 1  twin in line above vs 5-9 lines above (% of words; ratio)
+  VOYNICH              (22.7, 19.0, 1.19)
+  Hebrew (VA)          (15.7, 9.3, 1.68)
+  Syriac               (14.5, 9.7, 1.5)
+  Talmud (VA)          (17.1, 8.3, 2.05)
+  Arabic Quran (VA)    (11.1, 8.3, 1.34)
+  Latin Vulgate (VA)   (10.1, 7.3, 1.37)
+  Latin herbals        (3.0, 2.6, 1.18)
+  Czech 1613           (7.7, 6.2, 1.24)
+  Middle English       (20.4, 19.3, 1.06)
+  English KJV (VA)     (28.0, 23.8, 1.17)
+  Greek NT (VA)        (13.7, 9.8, 1.41)
+
+TEST 2  line-first / line-last words vs middle words: letter-mix difference % (first, last); extra length (first, last)
+  VOYNICH              (8.0, 14.2, 0.37, -0.21)
+  Hebrew (VA)          (3.0, 2.2, -0.02, -0.02)
+  Syriac               (2.0, 1.7, -0.01, 0.03)
+  Talmud (VA)          (2.1, 1.6, -0.03, 0.02)
+  Arabic Quran (VA)    (2.5, 1.8, -0.03, -0.07)
+  Latin Vulgate (VA)   (1.3, 1.1, -0.0, -0.12)
+  Latin herbals        (2.3, 2.1, -0.01, 0.13)
+  Czech 1613           (2.6, 2.1, -0.05, 0.04)
+  Middle English       (2.0, 1.7, 0.0, 0.01)
+  English KJV (VA)     (2.2, 1.4, -0.01, 0.01)
+  Greek NT (VA)        (2.8, 1.7, -0.11, -0.02)
+
+TEST 3  labels: share of label words that also appear in paragraph text
+  VOYNICH: 60.0% of label words (1186); distinct label words found: 46.7%
+  Macer herbal headings (plant names): 33.3% of heading words (156) appear in body text
+
+TEST 4  page topic words: % of repeated words concentrated (>=60%) on one page
+  VOYNICH (real pages)       2.2
+  Hebrew (VA)                14.0
+  Syriac                     12.9
+  Talmud (VA)                24.7
+  Arabic Quran (VA)          7.9
+  Latin Vulgate (VA)         10.0
+  Latin herbals              2.1
+  Czech 1613                 10.4
+  Middle English             9.6
+  English KJV (VA)           11.4
+  Greek NT (VA)              13.2
